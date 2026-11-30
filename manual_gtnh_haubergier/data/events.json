@@ -907,37 +907,37 @@
   {
     "name": "crop: thaumium oreberry",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: purple| AND |mutation pool: danger| AND |mutation pool: magic| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: purple|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: meatrose",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: chicken| AND |mutation pool: cow| AND |mutation pool: fish| AND |mutation pool: flower| AND |mutation pool: red| AND |crop: corium| AND |crop: egg plant| AND |crop: goldfish|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: thauminite oreberry",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: blue| AND |mutation pool: danger| AND |mutation pool: magic| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: void| AND |crop: thaumium oreberry|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: void metal oreberry",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: black| AND |mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: magic| AND |mutation pool: ore berry| AND |mutation pool: void| AND |crop: thaumium oreberry|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: oil berry",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: soul sand lily| AND |crop: withereed|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: rubyne",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: crystal| AND |mutation pool: red| AND |mutation pool: shiny| AND (|crop: nether wart| OR |crop: berry| OR (|crop: diareed| AND |crop: redstraw|))",
     "region": "cropsNH main"
   },
   {
