@@ -11,6 +11,12 @@
     "region": "rubber"
   },
   {
+    "name": "steam compressor reached",
+    "category": [],
+    "requires": "",
+    "region": "post compressor"
+  },
+  {
     "name": "BBF reached",
     "category": [],
     "requires": "",
@@ -943,146 +949,146 @@
   {
     "name": "crop: evil ore",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: crystal| AND |mutation pool: white| AND |mutation pool: evil| AND |mutation pool: fire| AND |mutation pool: nether|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: auronia",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: dense| AND |mutation pool: yellow| AND |mutation pool: tendrilly| AND |mutation pool: metal| AND |mutation pool: gold|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: silviscus",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: white| AND |mutation pool: metal| AND |mutation pool: leafy| AND |mutation pool: bush| AND |mutation pool: silver| AND |steam compressor reached|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: liveroot",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: root| AND |mutation pool: wood| AND |mutation pool: twillight forest| AND |mutation pool: brown| AND |mutation pool: tendrilly| AND |crop: torchberry| AND |crop: dark oak bonsai|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: tearstalks",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: white| AND |mutation pool: evil| AND |mutation pool: stem| AND |mutation pool: ingredient| AND |mutation pool: healing| AND |mutation pool: nether| AND |crop: soul sand lily| AND (|crop: nether stone lily| OR |crop: goldfish|)",
     "region": "cropsNH main"
   },
   {
     "name": "crop: withereed",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: reed| AND |mutation pool: coal| AND |mutation pool: fire| AND |mutation pool: black| AND |mutation pool: sulfur| AND |mutation pool: undead|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: knightly oreberry",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|twillight forest reached| AND |mutation pool: twillight forest| AND |mutation pool: ore berry| AND |mutation pool: danger| AND |mutation pool: gray| AND |mutation pool: metal| AND |crop: torchberry| AND (|crop: dark oak bonsai| OR |crop: iron oreberry|)",
     "region": "cropsNH main"
   },
   {
     "name": "crop: micadia",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: tine| AND |crop: bauxia|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: titania",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: bauxia| AND |crop: redstraw|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: god of thunder",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|crop: bobs-yer-uncle-ranks| AND |crop: withereed|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: enderbloom",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: magic| AND |mutation pool: alien| AND |mutation pool: void| AND |mutation pool: black| AND |mutation pool: flower| AND |crop: end stone lily| AND |crop: creeperweed|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: steeleafranks",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|mutation pool: iron| AND |mutation pool: twillight forest| AND |mutation pool: green| AND |mutation pool: tendrilly| AND |mutation pool: metal| AND |steam compressor reached| ",
+    "region": "cropsNH main" 
   },
   {
     "name": "crop: platina",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: diareed| AND |crop: rubyne|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: pyrolusium",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: red| AND |mutation pool: metal| AND |mutation pool: bush| AND |crop: nickelback|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: scheelinium",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: titania| AND |crop: pyrolusium| AND |crop: end stone lily|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: reactoria",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: titania| AND |crop: god of thunder|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: iridine",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: scheelinium| AND |crop: platina|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: osmianth",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: platina| AND |crop: scheelinium|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: star wart",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: withereed| AND |crop: titania| AND |crop: god of thunder|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: stargatium",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: iridine| AND |crop: trollplant|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: transformium",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: trollplant| AND |crop: bauxia| AND |crop: titania|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: diareed",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|mutation pool: reed| AND |mutation pool: crystal| AND |mutation pool: shiny| AND |mutation pool: coal| AND |mutation pool: fire| AND |mutation pool: blue|",
     "region": "cropsNH main"
   },
   {
     "name": "crop: space flower",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: end stone lily| AND |crop: titania|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: magical nightshade",
     "category": [ "cropsNH" ],
-    "requires": "",
-    "region": "cropsNH main"
+    "requires": "|crop: primordial berry| AND |crop: mana berry| AND |crop: cinderpearl| AND |crop: shimmerleaf|",
+    "region": "cropsNH breeder"
   },
   {
     "name": "crop: primordial berry",
