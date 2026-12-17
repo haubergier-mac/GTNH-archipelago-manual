@@ -3570,7 +3570,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "|mutation pool: food| AND |mutation pool: root| AND |mutation pool: yellow|"
+      "requires": "|crop potato|"
     },
     {
       "name": "Carrot stock",
@@ -3578,7 +3578,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "|mutation pool: food| AND |mutation pool: ingredient| AND |mutation pool: root| AND |mutation pool: orange|"
+      "requires": "|crop carrot|"
     },
     {
       "name": "Your first deterministic cross",
@@ -3586,7 +3586,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "|mutation pool: food| AND |mutation pool: ingredient| AND |mutation pool: root| AND |mutation pool: reed| AND |mutation pool: orange| AND |mutation pool: yellow| AND |mutation pool: green|"
+      "requires": "|crop potato| AND |crop carrot| AND |crop sugar cane|"
     },
     {
       "name": "Weeds",
@@ -3634,7 +3634,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "((|smeltery| AND |progressive mining level:4|) OR |BBF reached|) AND |plant lens| AND ((|mutation pool: food| AND |mutation pool: ingredient| AND |mutation pool: root| AND |mutation pool: orange|) OR (|mutation pool: food| AND |mutation pool: root| AND |mutation pool: yellow|) OR (|mutation pool: food| AND |mutation pool: reed| AND |mutation pool: green|))",
+      "requires": "((|smeltery| AND |progressive mining level:4|) OR |BBF reached|) AND |plant lens| AND (|crop: potato| OR |crop: carrot| OR |crop: sugar cane|)",
       "hint_entrance": "Available when the plant lens can be made and when either potatoes, carrots, or sugarcane can be planted"
     },
     {
@@ -3651,7 +3651,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": ""
+      "requires": "|crop: potato| AND |crop: carrot| AND |crop: sugar cane| AND |crop: stone lily|"
     },
     {
       "name": "Mutation titration",
