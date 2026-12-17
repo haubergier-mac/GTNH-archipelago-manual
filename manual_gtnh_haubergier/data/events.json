@@ -437,661 +437,661 @@
     "region": "cropsNH main"
   },
   {
-    "name": "crop: flowering vine",
+    "name": "crop flowering vine",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: climbable| AND |mutation pool: tendrilly| AND |mutation pool: flower| AND |crop: oxeye daisy| AND |crop: ivy|",
+    "requires": "|mutation pool climbable| AND |mutation pool tendrilly| AND |mutation pool flower| AND |crop oxeye daisy| AND |crop ivy|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: cotton",
+    "name": "crop cotton",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: white| AND |mutation pool: tendrilly| AND |mutation pool: cotton| AND |mutation pool: silk|",
+    "requires": "|mutation pool white| AND |mutation pool tendrilly| AND |mutation pool cotton| AND |mutation pool silk|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: cocoa",
+    "name": "crop cocoa",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: tree| AND |mutation pool: addictive| AND |mutation pool: bean| AND |mutation pool: brown| AND |mutation pool: leafy|",
+    "requires": "|mutation pool tree| AND |mutation pool addictive| AND |mutation pool bean| AND |mutation pool brown| AND |mutation pool leafy|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: fertilia",
+    "name": "crop fertilia",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: brown| AND |mutation pool: healing| AND |mutation pool: mushroom| AND |crop: corium| AND |crop: corpseplant|",
+    "requires": "|mutation pool brown| AND |mutation pool healing| AND |mutation pool mushroom| AND |crop corium| AND |crop corpseplant|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: necrobloom",
+    "name": "crop necrobloom",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: poison| AND |mutation pool: purple| AND |mutation pool: flower| AND |crop: spidernip| AND |crop: purple tulip|",
+    "requires": "|mutation pool danger| AND |mutation pool poison| AND |mutation pool purple| AND |mutation pool flower| AND |crop spidernip| AND |crop purple tulip|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: zomplant",
+    "name": "crop zomplant",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: brown| AND |mutation pool: evil| AND |mutation pool: food| AND |mutation pool: poison| AND |mutation pool: undead|",
+    "requires": "|mutation pool brown| AND |mutation pool evil| AND |mutation pool food| AND |mutation pool poison| AND |mutation pool undead|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: glowflower",
+    "name": "crop glowflower",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blue| AND |mutation pool: ingredient| AND |mutation pool:light| AND |mutation pool: nether| AND |mutation pool: shiny|",
+    "requires": "|mutation pool blue| AND |mutation pool ingredient| AND |mutation pool light| AND |mutation pool nether| AND |mutation pool shiny|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: sticky cane",
+    "name": "crop sticky cane",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: green| AND |mutation pool: reed| AND |mutation pool: sticky|",
+    "requires": "|mutation pool green| AND |mutation pool reed| AND |mutation pool sticky|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: blightberry",
+    "name": "crop blightberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: berry| AND |mutation pool: bush| AND |mutation pool: danger| AND |mutation pool: green| AND |mutation pool: healing| AND |mutation pool: ingredient| AND |mutation pool: nether| AND |mutation pool: poison|",
+    "requires": "|mutation pool addictive| AND |mutation pool berry| AND |mutation pool bush| AND |mutation pool danger| AND |mutation pool green| AND |mutation pool healing| AND |mutation pool ingredient| AND |mutation pool nether| AND |mutation pool poison|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: duskberry",
+    "name": "crop duskberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: berry| AND |mutation pool: bush| AND |mutation pool: danger| AND |mutation pool: gray| AND |mutation pool: ingredient| AND |mutation pool: nether| AND |mutation pool: poison|",
+    "requires": "|mutation pool addictive| AND |mutation pool berry| AND |mutation pool bush| AND |mutation pool danger| AND |mutation pool gray| AND |mutation pool ingredient| AND |mutation pool nether| AND |mutation pool poison|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: skyberry",
+    "name": "crop skyberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: berry| AND |mutation pool: bush| AND |mutation pool: danger| AND |mutation pool: blue| AND |mutation pool: ingredient| AND |mutation pool: nether| AND |mutation pool: poison|",
+    "requires": "|mutation pool addictive| AND |mutation pool berry| AND |mutation pool bush| AND |mutation pool danger| AND |mutation pool blue| AND |mutation pool ingredient| AND |mutation pool nether| AND |mutation pool poison|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: stingberry",
+    "name": "crop stingberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: berry| AND |mutation pool: bush| AND |mutation pool: danger| AND |mutation pool: brown| AND |mutation pool: ingredient| AND |mutation pool: nether| AND |mutation pool: poison|",
+    "requires": "|mutation pool addictive| AND |mutation pool berry| AND |mutation pool bush| AND |mutation pool danger| AND |mutation pool brown| AND |mutation pool ingredient| AND |mutation pool nether| AND |mutation pool poison|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: moss",
+    "name": "crop moss",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: climbable| AND |mutation pool: green| AND |mutation pool: tendrilly| AND |mutation pool: twillight forest|",
+    "requires": "|mutation pool climbable| AND |mutation pool green| AND |mutation pool tendrilly| AND |mutation pool twillight forest|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: saguaro cactus",
+    "name": "crop saguaro cactus",
     "category": [ "cropsNH" ],
-    "requires": "|crop: cactus| AND |crop: food|",
+    "requires": "|crop cactus| AND |crop food|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: sugar beet",
+    "name": "crop sugar beet",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: white| AND |crop: allium| AND |crop: sugar cane|",
+    "requires": "|mutation pool addictive| AND |mutation pool white| AND |crop allium| AND |crop sugar cane|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: goldfish",
+    "name": "crop goldfish",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: danger| AND |mutation pool: fish| AND |mutation pool: nether| AND |mutation pool: orange| AND |mutation pool: stem| AND |mutation pool: water| AND |crop: mandrake| AND |crop: water artichoke| AND |crop: water lily|",
+    "requires": "|mutation pool addictive| AND |mutation pool danger| AND |mutation pool fish| AND |mutation pool nether| AND |mutation pool orange| AND |mutation pool stem| AND |mutation pool water| AND |crop mandrake| AND |crop water artichoke| AND |crop water lily|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: inkbloom",
+    "name": "crop inkbloom",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: black| AND |mutation pool: flower| AND |mutation pool: water| AND |crop: blackberry| AND |crop: goldfish|",
+    "requires": "|mutation pool black| AND |mutation pool flower| AND |mutation pool water| AND |crop blackberry| AND |crop goldfish|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: chilly",
+    "name": "crop chilly",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: fire| AND |mutation pool: red|",
+    "requires": "|mutation pool fire| AND |mutation pool red|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: cucumber",
+    "name": "crop cucumber",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: green| AND |mutation pool: tendrilly|",
+    "requires": "|mutation pool green| AND |mutation pool tendrilly|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: grape",
+    "name": "crop grape",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: climbable| AND |mutation pool: leafy| AND |mutation pool: purple| AND |mutation pool: tendrilly|",
+    "requires": "|mutation pool climbable| AND |mutation pool leafy| AND |mutation pool purple| AND |mutation pool tendrilly|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: lemon",
+    "name": "crop lemon",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: leafy| AND |mutation pool: tree| AND |mutation pool: yellow|",
+    "requires": "|mutation pool leafy| AND |mutation pool tree| AND |mutation pool yellow|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: onion",
+    "name": "crop onion",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: brown| AND |mutation pool: root|",
+    "requires": "|mutation pool brown| AND |mutation pool root|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: sapphirum",
+    "name": "crop sapphirum",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blue| AND |mutation pool: crystal| AND |mutation pool: shiny| AND |crop: evil ore| AND |crop: lazulia|",
+    "requires": "|mutation pool blue| AND |mutation pool crystal| AND |mutation pool shiny| AND |crop evil ore| AND |crop lazulia|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: tomato",
+    "name": "crop tomato",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: leafy| AND |mutation pool: red| AND |mutation pool: tendrilly|",
+    "requires": "|mutation pool leafy| AND |mutation pool red| AND |mutation pool tendrilly|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: canola",
+    "name": "crop canola",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: oil| AND |mutation pool: wheat| AND |mutation pool: yellow| AND |crop: oxeye daisy| AND |crop: wheat|",
+    "requires": "|mutation pool oil| AND |mutation pool wheat| AND |mutation pool yellow| AND |crop oxeye daisy| AND |crop wheat|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: belladonna",
+    "name": "crop belladonna",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: flower| AND |mutation pool: poison| AND |mutation pool: purple|",
+    "requires": "|mutation pool flower| AND |mutation pool poison| AND |mutation pool purple|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: glint weed",
+    "name": "crop glint weed",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: flower| AND |mutation pool: magic| AND |mutation pool: orange| AND |crop: ember moss| AND |crop: vine|",
+    "requires": "|mutation pool flower| AND |mutation pool magic| AND |mutation pool orange| AND |crop ember moss| AND |crop vine|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: mandrake",
+    "name": "crop mandrake",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: brown| AND |mutation pool: danger| AND |mutation pool: evil| AND |mutation pool: flower| AND |mutation pool: magic| AND |crop: belladonna| AND |crop: carrot|",
+    "requires": "|mutation pool brown| AND |mutation pool danger| AND |mutation pool evil| AND |mutation pool flower| AND |mutation pool magic| AND |crop belladonna| AND |crop carrot|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: snowbell",
+    "name": "crop snowbell",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: flower| AND |mutation pool: poison| AND |mutation pool: white|",
+    "requires": "|mutation pool flower| AND |mutation pool poison| AND |mutation pool white|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: water artichoke",
+    "name": "crop water artichoke",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blue| AND |mutation pool: flower| AND |mutation pool: water|",
+    "requires": "|mutation pool blue| AND |mutation pool flower| AND |mutation pool water|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: wolfsbane",
+    "name": "crop wolfsbane",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: flower| AND |mutation pool: poison| AND |mutation pool: purple|",
+    "requires": "|mutation pool flower| AND |mutation pool poison| AND |mutation pool purple|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: glowheat",
+    "name": "crop glowheat",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: crystal| AND |mutation pool: light| AND |mutation pool: nether| AND |mutation pool: shiny| AND |mutation pool: wheat| AND |mutation pool: yellow| AND |crop: glowflower| AND |crop: wheat",
+    "requires": "|mutation pool crystal| AND |mutation pool light| AND |mutation pool nether| AND |mutation pool shiny| AND |mutation pool wheat| AND |mutation pool yellow| AND |crop glowflower| AND |crop wheat|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: salty root",
+    "name": "crop salty root",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: gray| AND |mutation pool: saltpeter| AND |crop: canola| AND |crop: sugar beet|",
+    "requires": "|mutation pool gray| AND |mutation pool saltpeter| AND |crop canola| AND |crop sugar beet|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: spidernip",
+    "name": "crop spidernip",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: evil| AND |mutation pool: poison| AND |mutation pool: silk| AND |mutation pool: white| AND |crop: flax| AND |crop: hemp| AND |crop: zomplant|",
+    "requires": "|mutation pool addictive| AND |mutation pool evil| AND |mutation pool poison| AND |mutation pool silk| AND |mutation pool white| AND |crop flax| AND |crop hemp| AND |crop zomplant|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: tea",
+    "name": "crop tea",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: leafy|",
+    "requires": "|mutation pool leafy|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: tin oreberry",
+    "name": "crop tin oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: shiny| AND |mutation pool: tin| AND |mutation pool: white|",
+    "requires": "|mutation pool danger| AND |mutation pool metal| AND |mutation pool ore berry| AND |mutation pool shiny| AND |mutation pool tin| AND |mutation pool white|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: glowing coral",
+    "name": "crop glowing coral",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: light| AND |mutation pool: purple| AND |mutation pool: shiny| AND |mutation pool: water|",
+    "requires": "|mutation pool light| AND |mutation pool purple| AND |mutation pool shiny| AND |mutation pool water|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: papyrus",
+    "name": "crop papyrus",
     "category": [ "cropsNH" ],
     "requires": "|mutation pool: white| AND |crop: birch bonsai| AND |crop: corium|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: corpseplant",
+    "name": "crop corpseplant",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: brown| AND |mutation pool: bush| AND |mutation pool: evil| AND |mutation pool: poison| AND |mutation pool: undead|",
+    "requires": "|mutation pool addictive| AND |mutation pool brown| AND |mutation pool bush| AND |mutation pool evil| AND |mutation pool poison| AND |mutation pool undead|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: hemp",
+    "name": "crop hemp",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: green| AND |mutation pool: silk| AND |mutation pool: stem| AND |crop: flax| AND |crop: papyrus|",
+    "requires": "|mutation pool addictive| AND |mutation pool green| AND |mutation pool silk| AND |mutation pool stem| AND |crop flax| AND |crop papyrus|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: gaia wart",
+    "name": "crop gaia wart",
     "category": [ "cropsNH" ],
-    "requires": "|crop: nether wart|",
+    "requires": "|crop nether wart|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: nickelback",
+    "name": "crop nickelback",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: fire| AND |mutation pool: metal|",
+    "requires": "|mutation pool fire| AND |mutation pool metal|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: tine",
+    "name": "crop tine",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: gray| AND |mutation pool: metal| AND |mutation pool: shiny| AND |mutation pool: stem| AND |mutation pool: tin| AND |mutation pool: wood|",
+    "requires": "|mutation pool gray| AND |mutation pool metal| AND |mutation pool shiny| AND |mutation pool stem| AND |mutation pool tin| AND |mutation pool wood|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: mana bean",
+    "name": "crop mana bean",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: bean| AND |mutation pool: brown| AND |mutation pool: magic|",
+    "requires": "|mutation pool bean| AND |mutation pool brown| AND |mutation pool magic|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: nether wart",
+    "name": "crop nether wart",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: nether| AND |mutation pool: red|",
+    "requires": "|mutation pool nether| AND |mutation pool red|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: hops",
+    "name": "crop hops",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: green| AND |mutation pool: wheat| AND |crop: dandelion| AND |crop: hemp|",
+    "requires": "|mutation pool green| AND |mutation pool wheat| AND |crop dandelion| AND |crop hemp|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: cinderpearl",
+    "name": "crop cinderpearl",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blaze| AND |mutation pool: magic| AND |mutation pool: orange| AND |BBF reached| AND |nether|",
+    "requires": "|mutation pool blaze| AND |mutation pool magic| AND |mutation pool orange| AND |BBF reached| AND |nether|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: shimmerleaf",
+    "name": "crop shimmerleaf",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: gray| AND |mutation pool: light| AND |mutation pool: magic| AND |mutation pool: poison| AND |mutation pool: silver|",
+    "requires": "|mutation pool gray| AND |mutation pool light| AND |mutation pool magic| AND |mutation pool poison| AND |mutation pool silver|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: aluminium oreberry",
+    "name": "crop aluminium oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: white|",
+    "requires": "|mutation pool danger| AND |mutation pool metal| AND |mutation pool ore berry| AND |mutation pool white|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: ardite oreberry",
+    "name": "crop ardite oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: orange| AND |mutation pool: ore berry|",
+    "requires": "|mutation pool danger| AND |mutation pool metal| AND |mutation pool orange| AND |mutation pool ore berry|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: cobalt oreberry",
+    "name": "crop cobalt oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blue| AND |mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: nether| AND |mutation pool: ore berry|",
+    "requires": "|mutation pool blue| AND |mutation pool danger| AND |mutation pool metal| AND |mutation pool nether| AND |mutation pool ore berry|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: copper oreberry",
+    "name": "crop copper oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: copper| AND |mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: orange| AND |mutation pool: ore berry| AND |mutation pool: shiny|",
+    "requires": "|mutation pool copper| AND |mutation pool danger| AND |mutation pool metal| AND |mutation pool orange| AND |mutation pool ore berry| AND |mutation pool shiny|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: essence berry",
+    "name": "crop essence berry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: green| AND |mutation pool: ore berry| AND |mutation pool: undead|",
+    "requires": "|mutation pool danger| AND |mutation pool green| AND |mutation pool ore berry| AND |mutation pool undead|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: gold oreberry",
+    "name": "crop gold oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: dense| AND |mutation pool: gold| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: yellow|",
+    "requires": "|mutation pool danger| AND |mutation pool dense| AND |mutation pool gold| AND |mutation pool metal| AND |mutation pool ore berry| AND |mutation pool yellow|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: iron oreberry",
+    "name": "crop iron oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: iron| AND |mutation pool: metal| AND |mutation pool: ore berry|",
+    "requires": "|mutation pool danger| AND |mutation pool iron| AND |mutation pool metal| AND |mutation pool ore berry|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: corium",
+    "name": "crop corium",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: brown| AND |mutation pool: cow| AND |mutation pool: mushroom|",
+    "requires": "|mutation pool brown| AND |mutation pool cow| AND |mutation pool mushroom|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: bauxia",
+    "name": "crop bauxia",
     "category": [ "cropsNH" ],
-    "requires": "",
+    "requires": "|crop galvania| AND |crop nickelback|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: coppon",
+    "name": "crop coppon",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: bush| AND |mutation pool: copper| AND |mutation pool: cotton| AND |mutation pool: metal| AND |mutation pool: orange| AND |mutation pool: shiny|",
+    "requires": "|mutation pool bush| AND |mutation pool copper| AND |mutation pool cotton| AND |mutation pool metal| AND |mutation pool orange| AND |mutation pool shiny|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: egg plant",
+    "name": "crop egg plant",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: chicken| AND |mutation pool: mushroom| AND |mutation pool: white| AND |crop: corium| AND |crop: oxeye daisy|",
+    "requires": "|mutation pool addictive| AND |mutation pool chicken| AND |mutation pool mushroom| AND |mutation pool white| AND |crop corium| AND |crop oxeye daisy|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: galvania",
+    "name": "crop galvania",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: bush| AND |mutation pool: metal| AND |mutation pool: white| AND |BBF reached| AND |nether|",
+    "requires": "|mutation pool bush| AND |mutation pool metal| AND |mutation pool white| AND |BBF reached| AND |nether|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: plumbilia",
+    "name": "crop plumbilia",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: dense| AND |mutation pool: lead| AND |mutation pool: metal| AND |mutation pool: purple| AND |mutation pool: tendrilly| AND |BBF reached| AND |nether|",
+    "requires": "|mutation pool dense| AND |mutation pool lead| AND |mutation pool metal| AND |mutation pool purple| AND |mutation pool tendrilly| AND |BBF reached| AND |nether|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: slimeplant",
+    "name": "crop slimeplant",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: evil| AND |mutation pool: leafy| AND |mutation pool: sticky| AND |mutation pool: tree| AND |crop: blue orchid| AND |crop: clay lily|",
+    "requires": "|mutation pool evil| AND |mutation pool leafy| AND |mutation pool sticky| AND |mutation pool tree| AND |crop blue orchid| AND |crop clay lily|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: thiosulfine",
+    "name": "crop thiosulfine",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: danger| AND |mutation pool: flower| AND |mutation pool: sulfur| AND |mutation pool: yellow| AND |BBF reached| AND |nether|",
+    "requires": "|mutation pool danger| AND |mutation pool flower| AND |mutation pool sulfur| AND |mutation pool yellow| AND |BBF reached| AND |nether|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: redstraw",
+    "name": "crop redstraw",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: light| AND |mutation pool: red| AND |mutation pool: stone| AND |mutation pool: wheat|",
+    "requires": "|mutation pool light| AND |mutation pool red| AND |mutation pool stone| AND |mutation pool wheat|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: milk wart",
+    "name": "crop milk wart",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: cow| AND |mutation pool: healing| AND |mutation pool: white| AND |crop: corium| AND |crop: nether wart|",
+    "requires": "|mutation pool cow| AND |mutation pool healing| AND |mutation pool white| AND |crop corium| AND |crop nether wart|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: cassitine",
+    "name": "crop cassitine",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: bush| AND |mutation pool: gray| AND |mutation pool: leafy| AND |mutation pool: metal| AND |mutation pool: shiny| AND |mutation pool: tin|",
+    "requires": "|mutation pool bush| AND |mutation pool gray| AND |mutation pool leafy| AND |mutation pool metal| AND |mutation pool shiny| AND |mutation pool tin|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: ferrofern",
+    "name": "crop ferrofern",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: gray| AND |mutation pool: iron| AND |mutation pool: metal| AND |mutation pool: tendrilly|",
+    "requires": "|mutation pool gray| AND |mutation pool iron| AND |mutation pool metal| AND |mutation pool tendrilly|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: malaxia",
+    "name": "crop malaxia",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: bush| AND |mutation pool: copper| AND |mutation pool: leafy| AND |mutation pool: metal| AND |mutation pool: orange|",
+    "requires": "|mutation pool bush| AND |mutation pool copper| AND |mutation pool leafy| AND |mutation pool metal| AND |mutation pool orange|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: plumbshade",
+    "name": "crop plumbshade",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: bush| AND |mutation pool: dense| AND |mutation pool: lead| AND |mutation pool: leafy| AND |mutation pool: metal| AND |mutation pool: purple|",
+    "requires": "|mutation pool bush| AND |mutation pool dense| AND |mutation pool lead| AND |mutation pool leafy| AND |mutation pool metal| AND |mutation pool purple| AND |BBF reached| AND |nether|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: bobs-yer-uncle-ranks",
+    "name": "crop bobs-yer-uncle-ranks",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: berry| AND |mutation pool: crystal| AND |mutation pool: shiny| AND |mutation pool: tendrilly|",
+    "requires": "|mutation pool berry| AND |mutation pool crystal| AND |mutation pool shiny| AND |mutation pool tendrilly|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: blazereed",
+    "name": "crop blazereed",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blaze| AND |mutation pool: evil| AND |mutation pool: fire| AND |mutation pool: nether| AND |mutation pool: orange| AND |mutation pool: sulfur|",
+    "requires": "|mutation pool blaze| AND |mutation pool evil| AND |mutation pool fire| AND |mutation pool nether| AND |mutation pool orange| AND |mutation pool sulfur|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: trollplant",
+    "name": "crop trollplant",
     "category": [ "cropsNH" ],
-    "requires": "|crop: fertilia| AND |crop: goldfish| AND |crop: reactoria|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: spanish moss",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: climbable| AND |mutation pool: magic| AND |crop: ember moss| AND |crop: moss|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: garnydinia",
-    "category": [ "cropsNH" ],
-    "requires": "|crop: diareed| AND |crop: redstraw|",
+    "requires": "|crop fertilia| AND |crop goldfish| AND |crop reactoria|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: creeperweed",
+    "name": "crop spanish moss",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: coal| AND |mutation pool: evil| AND |mutation pool: fire| AND |mutation pool: saltpeter| AND |mutation pool: sulfur| AND |mutation pool: tendrilly| AND |crop: nether lily| AND |crop: salty root| AND |crop: withereed|",
+    "requires": "|mutation pool climbable| AND |mutation pool magic| AND |crop ember moss| AND |crop moss|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: ember moss",
+    "name": "crop garnydinia",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: climbable| AND |mutation pool: red| AND |mutation pool: tendrilly| AND |mutation pool: danger| AND |mutation pool: fire| AND |crop: moss| AND |crop: red tulip|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: argentia",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: metal| AND |mutation pool: shiny| AND |mutation pool: silver| AND |mutation pool: tendrilly| AND |mutation pool: white|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: coffee",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: addictive| AND |mutation pool: bean| AND |mutation pool: brown| AND |mutation pool: leafy|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: lazulia",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blue| AND |mutation pool: crystal| AND |mutation pool: healing| AND |mutation pool: shiny|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: thaumium oreberry",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: purple| AND |mutation pool: danger| AND |mutation pool: magic| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: purple|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: meatrose",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: chicken| AND |mutation pool: cow| AND |mutation pool: fish| AND |mutation pool: flower| AND |mutation pool: red| AND |crop: corium| AND |crop: egg plant| AND |crop: goldfish|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: thauminite oreberry",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: blue| AND |mutation pool: danger| AND |mutation pool: magic| AND |mutation pool: metal| AND |mutation pool: ore berry| AND |mutation pool: void| AND |crop: thaumium oreberry|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: void metal oreberry",
-    "category": [ "cropsNH" ],
-    "requires": "|mutation pool: black| AND |mutation pool: danger| AND |mutation pool: metal| AND |mutation pool: magic| AND |mutation pool: ore berry| AND |mutation pool: void| AND |crop: thaumium oreberry|",
-    "region": "cropsNH main"
-  },
-  {
-    "name": "crop: oil berry",
-    "category": [ "cropsNH" ],
-    "requires": "|crop: soul sand lily| AND |crop: withereed|",
+    "requires": "|crop diareed| AND |crop redstraw|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: rubyne",
+    "name": "crop creeperweed",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: crystal| AND |mutation pool: red| AND |mutation pool: shiny| AND (|crop: nether wart| OR |crop: berry| OR (|crop: diareed| AND |crop: redstraw|))",
+    "requires": "|mutation pool coal| AND |mutation pool evil| AND |mutation pool fire| AND |mutation pool saltpeter| AND |mutation pool sulfur| AND |mutation pool tendrilly| AND |crop nether lily| AND |crop salty root| AND |crop withereed|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: evil ore",
+    "name": "crop ember moss",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: crystal| AND |mutation pool: white| AND |mutation pool: evil| AND |mutation pool: fire| AND |mutation pool: nether|",
+    "requires": "|mutation pool climbable| AND |mutation pool red| AND |mutation pool tendrilly| AND |mutation pool danger| AND |mutation pool fire| AND |crop moss| AND |crop red tulip|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: auronia",
+    "name": "crop argentia",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: dense| AND |mutation pool: yellow| AND |mutation pool: tendrilly| AND |mutation pool: metal| AND |mutation pool: gold|",
+    "requires": "|mutation pool metal| AND |mutation pool shiny| AND |mutation pool silver| AND |mutation pool tendrilly| AND |mutation pool white|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: silviscus",
+    "name": "crop coffee",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: white| AND |mutation pool: metal| AND |mutation pool: leafy| AND |mutation pool: bush| AND |mutation pool: silver| AND |steam compressor reached|",
+    "requires": "|mutation pool addictive| AND |mutation pool bean| AND |mutation pool brown| AND |mutation pool leafy|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: liveroot",
+    "name": "crop lazulia",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: root| AND |mutation pool: wood| AND |mutation pool: twillight forest| AND |mutation pool: brown| AND |mutation pool: tendrilly| AND |crop: torchberry| AND |crop: dark oak bonsai|",
+    "requires": "|mutation pool blue| AND |mutation pool crystal| AND |mutation pool healing| AND |mutation pool shiny|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: tearstalks",
+    "name": "crop thaumium oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: white| AND |mutation pool: evil| AND |mutation pool: stem| AND |mutation pool: ingredient| AND |mutation pool: healing| AND |mutation pool: nether| AND |crop: soul sand lily| AND (|crop: nether stone lily| OR |crop: goldfish|)",
+    "requires": "|mutation pool purple| AND |mutation pool danger| AND |mutation pool magic| AND |mutation pool metal| AND |mutation pool ore berry| AND |mutation pool purple|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: withereed",
+    "name": "crop meatrose",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: reed| AND |mutation pool: coal| AND |mutation pool: fire| AND |mutation pool: black| AND |mutation pool: sulfur| AND |mutation pool: undead|",
+    "requires": "|mutation pool chicken| AND |mutation pool cow| AND |mutation pool fish| AND |mutation pool flower| AND |mutation pool red| AND |crop corium| AND |crop egg plant| AND |crop goldfish|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: knightly oreberry",
+    "name": "crop thauminite oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|twillight forest reached| AND |mutation pool: twillight forest| AND |mutation pool: ore berry| AND |mutation pool: danger| AND |mutation pool: gray| AND |mutation pool: metal| AND |crop: torchberry| AND (|crop: dark oak bonsai| OR |crop: iron oreberry|)",
+    "requires": "|mutation pool blue| AND |mutation pool danger| AND |mutation pool magic| AND |mutation pool metal| AND |mutation pool ore berry| AND |mutation pool void| AND |crop thaumium oreberry|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: micadia",
+    "name": "crop void metal oreberry",
     "category": [ "cropsNH" ],
-    "requires": "|crop: tine| AND |crop: bauxia|",
+    "requires": "|mutation pool black| AND |mutation pool danger| AND |mutation pool metal| AND |mutation pool magic| AND |mutation pool ore berry| AND |mutation pool void| AND |crop thaumium oreberry|",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop oil berry",
+    "category": [ "cropsNH" ],
+    "requires": "|crop soul sand lily| AND |crop withereed|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: titania",
+    "name": "crop rubyne",
     "category": [ "cropsNH" ],
-    "requires": "|crop: bauxia| AND |crop: redstraw|",
+    "requires": "|mutation pool crystal| AND |mutation pool red| AND |mutation pool shiny| AND (|crop nether wart| OR |crop berry| OR (|crop diareed| AND |crop redstraw|))",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop evil ore",
+    "category": [ "cropsNH" ],
+    "requires": "|mutation pool crystal| AND |mutation pool white| AND |mutation pool evil| AND |mutation pool fire| AND |mutation pool nether|",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop auronia",
+    "category": [ "cropsNH" ],
+    "requires": "|mutation pool dense| AND |mutation pool yellow| AND |mutation pool tendrilly| AND |mutation pool metal| AND |mutation pool gold|",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop silviscus",
+    "category": [ "cropsNH" ],
+    "requires": "|mutation pool white| AND |mutation pool metal| AND |mutation pool leafy| AND |mutation pool bush| AND |mutation pool silver| AND |steam compressor reached|",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop liveroot",
+    "category": [ "cropsNH" ],
+    "requires": "|mutation pool root| AND |mutation pool wood| AND |mutation pool twillight forest| AND |mutation pool brown| AND |mutation pool tendrilly| AND |crop torchberry| AND |crop dark oak bonsai|",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop tearstalks",
+    "category": [ "cropsNH" ],
+    "requires": "|mutation pool white| AND |mutation pool evil| AND |mutation pool stem| AND |mutation pool ingredient| AND |mutation pool healing| AND |mutation pool nether| AND |crop soul sand lily| AND (|crop nether stone lily| OR |crop goldfish|)",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop withereed",
+    "category": [ "cropsNH" ],
+    "requires": "|mutation pool reed| AND |mutation pool coal| AND |mutation pool fire| AND |mutation pool black| AND |mutation pool sulfur| AND |mutation pool undead|",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop knightly oreberry",
+    "category": [ "cropsNH" ],
+    "requires": "|twillight forest reached| AND |mutation pool twillight forest| AND |mutation pool ore berry| AND |mutation pool danger| AND |mutation pool gray| AND |mutation pool metal| AND |crop torchberry| AND (|crop dark oak bonsai| OR |crop iron oreberry|)",
+    "region": "cropsNH main"
+  },
+  {
+    "name": "crop micadia",
+    "category": [ "cropsNH" ],
+    "requires": "|crop tine| AND |crop bauxia|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: god of thunder",
+    "name": "crop titania",
     "category": [ "cropsNH" ],
-    "requires": "|crop: bobs-yer-uncle-ranks| AND |crop: withereed|",
+    "requires": "|crop bauxia| AND |crop redstraw|",
+    "region": "cropsNH breeder"
+  },
+  {
+    "name": "crop god of thunder",
+    "category": [ "cropsNH" ],
+    "requires": "|crop bobs-yer-uncle-ranks| AND |crop withereed|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: enderbloom",
+    "name": "crop enderbloom",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: magic| AND |mutation pool: alien| AND |mutation pool: void| AND |mutation pool: black| AND |mutation pool: flower| AND |crop: end stone lily| AND |crop: creeperweed|",
+    "requires": "|mutation pool magic| AND |mutation pool alien| AND |mutation pool void| AND |mutation pool black| AND |mutation pool flower| AND |crop end stone lily| AND |crop creeperweed|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: steeleafranks",
+    "name": "crop steeleafranks",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: iron| AND |mutation pool: twillight forest| AND |mutation pool: green| AND |mutation pool: tendrilly| AND |mutation pool: metal| AND |steam compressor reached| ",
+    "requires": "|mutation pool iron| AND |mutation pool twillight forest| AND |mutation pool green| AND |mutation pool tendrilly| AND |mutation pool metal| AND |steam compressor reached| ",
     "region": "cropsNH main" 
   },
   {
-    "name": "crop: platina",
+    "name": "crop platina",
     "category": [ "cropsNH" ],
-    "requires": "|crop: diareed| AND |crop: rubyne|",
+    "requires": "|crop diareed| AND |crop rubyne|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: pyrolusium",
+    "name": "crop pyrolusium",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: red| AND |mutation pool: metal| AND |mutation pool: bush| AND |crop: nickelback|",
+    "requires": "|mutation pool red| AND |mutation pool metal| AND |mutation pool bush| AND |crop nickelback|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: scheelinium",
+    "name": "crop scheelinium",
     "category": [ "cropsNH" ],
-    "requires": "|crop: titania| AND |crop: pyrolusium| AND |crop: end stone lily|",
+    "requires": "|crop titania| AND |crop pyrolusium| AND |crop end stone lily|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: reactoria",
+    "name": "crop reactoria",
     "category": [ "cropsNH" ],
-    "requires": "|crop: titania| AND |crop: god of thunder|",
+    "requires": "|crop titania| AND |crop god of thunder|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: iridine",
+    "name": "crop iridine",
     "category": [ "cropsNH" ],
-    "requires": "|crop: scheelinium| AND |crop: platina|",
+    "requires": "|crop scheelinium| AND |crop platina|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: osmianth",
+    "name": "crop osmianth",
     "category": [ "cropsNH" ],
-    "requires": "|crop: platina| AND |crop: scheelinium|",
+    "requires": "|crop platina| AND |crop scheelinium|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: star wart",
+    "name": "crop star wart",
     "category": [ "cropsNH" ],
-    "requires": "|crop: withereed| AND |crop: titania| AND |crop: god of thunder|",
+    "requires": "|crop withereed| AND |crop titania| AND |crop god of thunder|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: stargatium",
+    "name": "crop stargatium",
     "category": [ "cropsNH" ],
-    "requires": "|crop: iridine| AND |crop: trollplant|",
+    "requires": "|crop iridine| AND |crop trollplant|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: transformium",
+    "name": "crop transformium",
     "category": [ "cropsNH" ],
-    "requires": "|crop: trollplant| AND |crop: bauxia| AND |crop: titania|",
+    "requires": "|crop trollplant| AND |crop bauxia| AND |crop titania|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: diareed",
+    "name": "crop diareed",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: reed| AND |mutation pool: crystal| AND |mutation pool: shiny| AND |mutation pool: coal| AND |mutation pool: fire| AND |mutation pool: blue|",
+    "requires": "|mutation pool reed| AND |mutation pool crystal| AND |mutation pool shiny| AND |mutation pool coal| AND |mutation pool fire| AND |mutation pool blue|",
     "region": "cropsNH main"
   },
   {
-    "name": "crop: space flower",
+    "name": "crop space flower",
     "category": [ "cropsNH" ],
-    "requires": "|crop: end stone lily| AND |crop: titania|",
+    "requires": "|crop end stone lily| AND |crop titania|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: magical nightshade",
+    "name": "crop magical nightshade",
     "category": [ "cropsNH" ],
-    "requires": "|crop: primordial berry| AND |crop: mana berry| AND |crop: cinderpearl| AND |crop: shimmerleaf|",
+    "requires": "|crop primordial berry| AND |crop mana berry| AND |crop cinderpearl| AND |crop shimmerleaf|",
     "region": "cropsNH breeder"
   },
   {
-    "name": "crop: primordial berry",
+    "name": "crop primordial berry",
     "category": [ "cropsNH" ],
     "requires": "",
     "region": "cropsNH main"
