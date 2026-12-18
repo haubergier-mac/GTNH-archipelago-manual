@@ -134,7 +134,7 @@
   },
   "cropsNH main": {
     "connects_to": [],
-    "requires": "((|smeltery| AND |progressive mining level:4|) OR |BBF reached|) AND |plant lens| AND |crop: potato| AND |crop: carrot| AND |crop: sugar cane| AND |crop: stone lily|"
+    "requires": "((|smeltery| AND |progressive mining level:4|) OR |BBF reached|) AND |plant lens| AND |crop potato| AND |crop carrot| AND |crop sugar cane| AND |crop stone lily|"
   }, 
   "cropsNH LV": {
     "connects_to": [],

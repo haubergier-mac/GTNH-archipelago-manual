@@ -12,7 +12,7 @@
             "hidden": false
         },
         "death_link": {
-            "default": true
+            "default": false
         },
         "filler_traps": {
             "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",

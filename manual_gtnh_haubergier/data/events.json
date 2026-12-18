@@ -41,7 +41,7 @@
     "region": "cropsNH main"
   },
   {
-    "name": "crop diorite lily",
+    "name": "crop diorite lily",  
     "category": [ "cropsNH" ],
     "requires": "|crop stone lily| AND |mutation pool white|",
     "region": "cropsNH main"
@@ -175,7 +175,7 @@
   {
     "name": "crop oak bonsai",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool leafy| AND |mutation pool tree| AND |mutation pool brown| AND |mutation pool food| AND |mutation pool: wood|",
+    "requires": "|mutation pool leafy| AND |mutation pool tree| AND |mutation pool brown| AND |mutation pool food| AND |mutation pool wood|",
     "region": "cropsNH main"
   },
   {
@@ -517,7 +517,7 @@
   {
     "name": "crop saguaro cactus",
     "category": [ "cropsNH" ],
-    "requires": "|crop cactus| AND |crop food|",
+    "requires": "|crop cactus| AND |mutation pool food|",
     "region": "cropsNH main"
   },
   {
@@ -661,7 +661,7 @@
   {
     "name": "crop papyrus",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool: white| AND |crop: birch bonsai| AND |crop: corium|",
+    "requires": "|mutation pool white| AND |crop birch bonsai| AND |crop corium|",
     "region": "cropsNH main"
   },
   {
@@ -883,7 +883,7 @@
   {
     "name": "crop creeperweed",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool coal| AND |mutation pool evil| AND |mutation pool fire| AND |mutation pool saltpeter| AND |mutation pool sulfur| AND |mutation pool tendrilly| AND |crop nether lily| AND |crop salty root| AND |crop withereed|",
+    "requires": "|mutation pool coal| AND |mutation pool evil| AND |mutation pool fire| AND |mutation pool saltpeter| AND |mutation pool sulfur| AND |mutation pool tendrilly| AND |crop nether stone lily| AND |crop salty root| AND |crop withereed|",
     "region": "cropsNH main"
   },
   {
@@ -1087,7 +1087,7 @@
   {
     "name": "crop magical nightshade",
     "category": [ "cropsNH" ],
-    "requires": "|crop primordial berry| AND |crop mana berry| AND |crop cinderpearl| AND |crop shimmerleaf|",
+    "requires": "|crop primordial berry| AND |crop mana bean| AND |crop cinderpearl| AND |crop shimmerleaf|",
     "region": "cropsNH breeder"
   },
   {

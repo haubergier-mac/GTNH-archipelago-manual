@@ -3634,7 +3634,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "((|smeltery| AND |progressive mining level:4|) OR |BBF reached|) AND |plant lens| AND (|crop: potato| OR |crop: carrot| OR |crop: sugar cane|)",
+      "requires": "((|smeltery| AND |progressive mining level:4|) OR |BBF reached|) AND |plant lens| AND (|crop potato| OR |crop carrot| OR |crop sugar cane|)",
       "hint_entrance": "Available when the plant lens can be made and when either potatoes, carrots, or sugarcane can be planted"
     },
     {
