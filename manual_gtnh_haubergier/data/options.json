@@ -22,7 +22,6 @@
         }
     },
     "user": {
-        },
        "Last_tier_progression": {
           "description": [
             "Enable all quests that can be obtained up to the specified tier",
@@ -33,7 +32,7 @@
           "type": "Range",
           "default": 0,
           "range_start": 0,
-          "range_end": 13
+          "range_end": 1
        },
         "Include_helpful_items":{
             "description": [
@@ -51,8 +50,7 @@
               "WARNING: has a high amount of quests locked behind having a max stat crop"
             ],
             "type": "Toggle",
-          "default": false,
-            "hidden": true
+            "default": false
         },
         "Include_Early_Thaumcraft":{
             "description": [
@@ -122,5 +120,5 @@
             "default": false,
             "hidden": true
         }
-       
+      }
     }

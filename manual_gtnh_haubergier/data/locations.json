@@ -1990,7 +1990,7 @@
       "victory": true,
       "region": "rubber",
       "category": [
-        "Tier 0.5: steam"
+        "Goal"
       ],
       "requires": "|progressive motor:1| AND |electronic circuit| AND |progressive machine hull:1| AND |progressive steam turbine:1| AND |resistors| AND |vacuum tubes| AND |progressive circuit board:1|"
     },
@@ -2663,7 +2663,7 @@
       "name": "Basic circuit assembler (LV goal)",
       "region": "post EBF",
       "category": [
-        "Tier 1: LV"
+        "Goal"
       ],
       "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |good circuit| AND |progressive emitter:1|",
       "victory": true
@@ -2677,12 +2677,12 @@
       "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1|"
     },
     {
-      "name": "post EBF",
+      "name": "Analysing the soil",
       "region": "LV start",
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive seismic prospector:1|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1| AND |progressive seismic prospector:1|"
     },
     {
       "name": "I guess it's an inkjet?",
@@ -2690,7 +2690,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive printer:1|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1| AND |progressive seismic prospector:1| AND |progressive printer:1|"
     },
     {
       "name": "Mercury",
@@ -3528,7 +3528,8 @@
       "name": "Ice, ice, baby",
       "region": "LV start",
       "category": [
-        "Feeding yourself"
+        "Feeding yourself",
+        "LV_Progression"
       ],
       "requires": "|progressive piston:1| AND |progressive bending machine:1| AND |progressive forming press:1|"
     },
@@ -3651,7 +3652,7 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "|crop: potato| AND |crop: carrot| AND |crop: sugar cane| AND |crop: stone lily|"
+      "requires": "|crop potato| AND |crop carrot| AND |crop sugar cane| AND |crop stone lily|"
     },
     {
       "name": "Mutation titration",

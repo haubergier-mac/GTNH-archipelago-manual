@@ -355,7 +355,7 @@
   {
     "name": "crop white tulip",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool flower| AND |mutation pool white| AND |mutation pool tulip",
+    "requires": "|mutation pool flower| AND |mutation pool white| AND |mutation pool tulip|",
     "region": "cropsNH main"
   },
   {

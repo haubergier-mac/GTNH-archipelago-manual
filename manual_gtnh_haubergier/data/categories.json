@@ -7,43 +7,69 @@
     "yaml_option": [ "Include_The_Green_Revolution_quests" ],
     "hidden": true
   },
-  "LV_Progression": {
+  "Tier 1: LV": {
+  },
+  "LV_Progression":{
     "hidden": true
   },
-  "MV_Progression": {
+  "Tier 2: MV": {
+  },
+  "MV_Progression":{
     "hidden": true
   },
-  "HV_Progression": {
+  "Tier 3: HV": {
+  },
+  "HV_Progression":{
     "hidden": true
   },
-  "EV_Progression": {
+  "Tier 4: EV": {
+  },
+  "EV_Progression":{
     "hidden": true
   },
-  "IV_Progression": {
+  "Tier 5: IV": {
+  },
+  "IV_Progression":{
     "hidden": true
   },
-  "LuV_Progression": {
+  "Tier 6: LuV": {
+  },
+  "LuV_Progression":{
     "hidden": true
   },
-  "ZPM_Progression": {
+  "Tier 7: ZPM": {
+  },
+  "ZPM_Progression":{
     "hidden": true
   },
-  "UV_Progression": {
+  "Tier 8: UV": {
+  },
+  "UV_Progression":{
     "hidden": true
   },
-  "UHV_Progression": {
+  "Tier 9: UHV": {
+  },
+  "UHV_Progression":{
     "hidden": true
   },
-  "UEV_Progression": {
+  "Tier 10: UEV": {
+  },
+  "UEV_Progression":{
     "hidden": true
   },
-  "UIV_Progression": {
+  "Tier 11: UIV": {
+  },
+  "UIV_Progression":{
     "hidden": true
   },
-  "UMV_Progression": {
+  "Tier 12: UMV": {
+  },
+  "UMV_Progression":{
     "hidden": true
   },
-  "UXV_Progression": {
+  "Tier 13: UXV": {
+  },
+  "UXV_Progression":{
     "hidden": true
   }
 }

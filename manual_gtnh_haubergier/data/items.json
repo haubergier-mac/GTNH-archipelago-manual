@@ -297,6 +297,15 @@
     },
     {
       "count": 1,
+      "name": "the end",
+      "category": [
+        "dimensions",
+        "HV_Progression"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "soft mallet",
       "category": [
         "GT items"
@@ -1049,7 +1058,7 @@
       "count": 1,
       "name": "small coal boiler",
       "category": [
-        "Steam machines",
+        "steam machines",
         "Generators"
       ],
       "progression": true
@@ -1058,7 +1067,7 @@
       "count": 1,
       "name": "steam furnace",
       "category": [
-        "Steam machines"
+        "steam machines"
       ],
       "progression": true
     },
@@ -1066,7 +1075,7 @@
       "count": 1,
       "name": "lava boiler",
       "category": [
-        "Steam machines",
+        "steam machines",
         "Generators"
       ],
       "progression": true
@@ -1075,7 +1084,7 @@
       "count": 1,
       "name": "solar boiler",
       "category": [
-        "Steam machines",
+        "steam machines",
         "Generators"
       ],
       "progression": true
@@ -1084,7 +1093,7 @@
       "count": 1,
       "name": "steam alloy smelter",
       "category": [
-        "Steam machines"
+        "steam machines"
       ],
       "progression": true
     },
@@ -1092,7 +1101,7 @@
       "count": 1,
       "name": "steam macerator",
       "category": [
-        "Steam machines"
+        "steam machines"
       ],
       "progression": true
     },
@@ -1100,7 +1109,7 @@
       "count": 1,
       "name": "steam compressor",
       "category": [
-        "Steam machines"
+        "steam machines"
       ],
       "progression": true
     },
@@ -1108,7 +1117,7 @@
       "count": 1,
       "name": "steam extractor",
       "category": [
-        "Steam machines"
+        "steam machines"
       ],
       "progression": true
     },
@@ -1116,7 +1125,7 @@
       "count": 1,
       "name": "steam forge hammer",
       "category": [
-        "Steam machines"
+        "steam machines"
       ],
       "progression": true
     },
@@ -1141,7 +1150,7 @@
       "count": 1,
       "name": "steam hearth",
       "category": [
-        "Steam machines",
+        "steam machines",
         "multiblocks"
       ],
       "progression": true
@@ -1159,7 +1168,7 @@
       "count": 1,
       "name": "water pump",
       "category": [
-        "Steam machines",
+        "steam machines",
         "multiblocks"
       ],
       "progression": true
