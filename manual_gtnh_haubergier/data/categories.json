@@ -7,7 +7,69 @@
     "yaml_option": [ "Include_The_Green_Revolution_quests" ],
     "hidden": true
   },
-  "LV_Progression": {
+  "Tier 1: LV": {
+  },
+  "LV_Progression":{
+    "hidden": true
+  },
+  "Tier 2: MV": {
+  },
+  "MV_Progression":{
+    "hidden": true
+  },
+  "Tier 3: HV": {
+  },
+  "HV_Progression":{
+    "hidden": true
+  },
+  "Tier 4: EV": {
+  },
+  "EV_Progression":{
+    "hidden": true
+  },
+  "Tier 5: IV": {
+  },
+  "IV_Progression":{
+    "hidden": true
+  },
+  "Tier 6: LuV": {
+  },
+  "LuV_Progression":{
+    "hidden": true
+  },
+  "Tier 7: ZPM": {
+  },
+  "ZPM_Progression":{
+    "hidden": true
+  },
+  "Tier 8: UV": {
+  },
+  "UV_Progression":{
+    "hidden": true
+  },
+  "Tier 9: UHV": {
+  },
+  "UHV_Progression":{
+    "hidden": true
+  },
+  "Tier 10: UEV": {
+  },
+  "UEV_Progression":{
+    "hidden": true
+  },
+  "Tier 11: UIV": {
+  },
+  "UIV_Progression":{
+    "hidden": true
+  },
+  "Tier 12: UMV": {
+  },
+  "UMV_Progression":{
+    "hidden": true
+  },
+  "Tier 13: UXV": {
+  },
+  "UXV_Progression":{
     "hidden": true
   }
 }
