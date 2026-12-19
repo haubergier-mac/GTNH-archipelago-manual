@@ -3684,8 +3684,872 @@
       "category": [
         "The green revolution"
       ],
-      "requires": "",
+      "requires": "|crop stone lily| AND |crop andesite lily| AND |crop diorite lily| AND |crop tuff lily| AND |crop deepslate lily|",
       "hint_entrance": "Should all be very high change from breeding 2 stone lilies together"
+    },
+    {
+      "name": "Clay lilies",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop clay lily|"
+    },
+    {
+      "name": "Sand lilies",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop sand lily|"
+    },
+    {
+      "name": "Netherrack lilies",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop nether stone lily| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Soul sand lilies",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop soul sand lily| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Marble lily",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop marble lily|"
+    },
+    {
+      "name": "Basalt lilies",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop basalt lily|"
+    },
+    {
+      "name": "Granitic lilies|",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop granite lily| AND |crop red granite lily| AND |crop black granite lily|"
+    },
+    {
+      "name": "Pam's who?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Speedy berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop berry|"
+    },
+    {
+      "name": "Not so evil berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop strawberry| AND |crop raspberry| AND |crop maloberry| AND |crop blueberry| AND |crop blackberry| AND |crop huckleberry|"
+    },
+    {
+      "name": "Leafy... grains?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop wheat| AND |crop barley| AND |crop tea| AND |crop cocoa|"
+    },
+    {
+      "name": "Hops, the source of beer",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop wheat| AND |crop barley| AND |crop tea| AND |crop cocoa| AND |crop hops|"
+    },
+    {
+      "name": "Caffeine",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|steam compressor reached| AND |crop coffee|"
+    },
+    {
+      "name": "Evil berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|BBF reached| AND |nether| AND |crop duskberry| AND |crop stingberry| AND |crop blightberry| AND |crop skyberry|"
+    },
+    {
+      "name": "Other fruits",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop tomato| AND |crop chilly| AND |crop lemon| AND |crop grape| AND |crop melon|"
+    },
+    {
+      "name": "Don't forget your veggies",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop cucumber| AND |crop turnip| AND |crop onion| AND |crop wild carrot| AND |crop carrot| AND |crop potato| AND |crop pumpkin|"
+    },
+    {
+      "name": "Magical agriculture",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Warts!",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|EBF reached| AND |nether| AND |crop nether wart| AND |crop gaia wart|"
+    },
+    {
+      "name": "Witchery seeds",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop belladonna| AND |crop ember moss| AND |crop garlic| AND |crop glint weed| AND |crop mandrake| AND |crop snowbell| AND |crop spanish moss| AND |crop water artichoke| AND |crop wolfsbane|"
+    },
+    {
+      "name": "Shimmering leaves",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop shimmerleaf|"
+    },
+    {
+      "name": "Cindering pearls",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop cinderpearl|"
+    },
+    {
+      "name": "Becoming a florist",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Free torches!",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop torchberry|"
+    },
+    {
+      "name": "Creeping climbers",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop vine| AND |crop flowering vine| AND |crop thornvine| AND |crop ivy| AND |crop moss|"
+    },
+    {
+      "name": "Flower power!",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop dayflower| AND |crop allium| AND |crop azure bluet| AND |crop white tulip| AND |crop pink tulip| AND |crop oxeye daisy| AND |crop blue orchid| AND |crop poppy| AND |crop dandelion| AND |crop purple tulip| AND |crop orange tulip| AND |crop red tulip|"
+    },
+    {
+      "name": "Is that really a flower?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop brown mushroom| AND |crop red mushroom| AND |crop blue glowshroom| AND |crop purple glowshroom| AND |crop green glowshroom| AND |crop glowshroom|"
+    },
+    {
+      "name": "More flowers",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop indigo| AND |crop water lily| AND |crop necrobloom| AND |crop inkbloom|"
+    },
+    {
+      "name": "Positively glowing",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop glowing coral| AND |crop glowflower| AND |crop glowheat| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "The art of bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Oak bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop oak bonsai|"
+    },
+    {
+      "name": "Birch bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop birch bonsai|"
+    },
+    {
+      "name": "Dark oak bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop dark oak bonsai|"
+    },
+    {
+      "name": "Acacia bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop acacia bonsai|"
+    },
+    {
+      "name": "Jungle bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop jungle bonsai|"
+    },
+    {
+      "name": "Bamboo 'bonsai'",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop bamboo shoot|"
+    },
+    {
+      "name": "Spruce bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop spruce bonsai|"
+    },
+    {
+      "name": "Rubber bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop rubber bonsai|"
+    },
+    {
+      "name": "Slimy bonsai",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|rubber reached|"
+    },
+    {
+      "name": "Metallic crops",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Bauxia",
+      "region": "cropsNH breeder",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop bauxia|"
+    },
+    {
+      "name": "Micadia",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop micadia|"
+    },
+    {
+      "name": "Tine",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop tine|"
+    },
+    {
+      "name": "Thiosulfine",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop thiosulfine|"
+    },
+    {
+      "name": "Who the heck is bob?",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop bobs-yer-uncle-ranks|"
+    },
+    {
+      "name": "Galvania",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop galvania|"
+    },
+    {
+      "name": "Argentia",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop argentia|"
+    },
+    {
+      "name": "Coppon",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop coppon|"
+    },
+    {
+      "name": "pyrolusium",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop pyrolusium|"
+    },
+    {
+      "name": "Auronia",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop auronia|"
+    },
+    {
+      "name": "Plumbilia",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop plumbilia|"
+    },
+    {
+      "name": "Nickelback",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop nickelback|"
+    },
+    {
+      "name": "Ferrofern",
+      "region": "cropsNH LV",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop ferrofern|"
+    },
+    {
+      "name": "Crops to mobs",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Vegan leather?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop corium|"
+    },
+    {
+      "name": "Plant based milk",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop milk wart|"
+    },
+    {
+      "name": "Farming the graveyard",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop corpseplant| AND |crop zomplant|"
+    },
+    {
+      "name": "Slimy seeds",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop slimeplant|"
+    },
+    {
+      "name": "The ground is crying",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop tearstalks| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Blazes too hard to kill?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop blazereed| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Why does my plant bawk like a chicken?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop egg plant|"
+    },
+    {
+      "name": "Wither skulls easy style",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop withereed| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Explosive growth",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop creeperweed| AND |BBF reached|"
+    },
+    {
+      "name": "Plant based meats",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop meatrose|"
+    },
+    {
+      "name": "Growing spiders",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop spidernip| AND |crop eyebulb|"
+    },
+    {
+      "name": "Fish oil supplement",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop goldfish|"
+    },
+    {
+      "name": "Passive production",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Renewable oil - no diagenis required",
+      "region": "cropsNH breeder",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop oil berry|"
+    },
+    {
+      "name": "Getting dusty",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "More copper",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop malaxia|"
+    },
+    {
+      "name": "More tin",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop cassitine|"
+    },
+    {
+      "name": "Steelyamon",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|twillight forest reached| AND |crop steeleafranks|"
+    },
+    {
+      "name": "Cover crops? Who needs those?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop fertilia|"
+    },
+    {
+      "name": "More red, less wheat",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop redstraw|"
+    },
+    {
+      "name": "Not a mandrake",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|twillight forest reached| AND |crop liveroot|"
+    },
+    {
+      "name": "Not the pipes",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop plumbshade| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Silver and... silver",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop silviscus| AND |steam compressor reached|"
+    },
+    {
+      "name": "Gem crops",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Red touch yellow",
+      "region": "cropsNH breeder",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop garnydinia|"
+    },
+    {
+      "name": "Lucky!",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop lazulia|"
+    },
+    {
+      "name": "Deep blue sea of sapphires",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop sapphirum| AND |twillight forest reached|"
+    },
+    {
+      "name": "Rubyne",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop rubyne|"
+    },
+    {
+      "name": "Oh-Oh-Oh-Olivia",
+      "region": "cropsNH breeder",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop olivia|"
+    },
+    {
+      "name": "Evil...",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop evil ore| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "A proposal?!",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop diareed|"
+    },
+    {
+      "name": "Ore berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Iron berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop iron oreberry|"
+    },
+    {
+      "name": "Ardite berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop ardite oreberry| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Copper berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop copper oreberry|"
+    },
+    {
+      "name": "A knightly stock",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop knightly oreberry| AND |twillight forest reached|"
+    },
+    {
+      "name": "Tin berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop tin oreberry|"
+    },
+    {
+      "name": "Feeling a little like a noob?",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop essence berry|"
+    },
+    {
+      "name": "Golden berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop gold oreberry|"
+    },
+    {
+      "name": "Aluminium berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop aluminium oreberry| AND |EBF reached| AND |twillight forest|"
+    },
+    {
+      "name": "Cobalt berries",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop cobalt oreberry| AND |BBF reached| AND |nether|"
+    },
+    {
+      "name": "Organic materials",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "New threads",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop flax| AND |crop cotton|"
+    },
+    {
+      "name": "Salty!",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop salty root|"
+    },
+    {
+      "name": "Sweet tooth",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop sugar beet|"
+    },
+    {
+      "name": "Paper",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop papyrus|"
+    },
+    {
+      "name": "Sticky canes",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop sticky cane|"
+    },
+    {
+      "name": "Hemp",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop hemp|"
+    },
+    {
+      "name": "Put the petal to the metal...",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop canola|"
+    },
+    {
+      "name": "cacti",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": "|crop cactus| AND |crop saguaro cactus|"
+    },
+    {
+      "name": "crop stats",
+      "region": "cropsNH base",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "A summary of crossbreeding",
+      "region": "cropsNH base",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "crop nutrients",
+      "region": "cropsNH base",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Bringing the biome to you",
+      "region": "cropsNH main",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Environmental preferences",
+      "region": "cropsNH base",
+      "category": [
+        "The green revolution"
+      ],
+      "requires": ""
     },
     {
       "name": "wet dirt armor?",

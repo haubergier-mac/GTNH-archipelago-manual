@@ -23,6 +23,12 @@
     "region": "post BBF"
   },
   {
+    "name": "EBF reached",
+    "category": [],
+    "requires": "",
+    "region": "post EBF"
+  },
+  {
     "name": "twillight forest reached",
     "category": [],
     "requires": "|twillight forest| AND |progressive piston:1| AND |progressive conveyor:1| AND |progressive assembler:1| AND |progressive robot arm:1|",
@@ -817,7 +823,7 @@
   {
     "name": "crop redstraw",
     "category": [ "cropsNH" ],
-    "requires": "|mutation pool light| AND |mutation pool red| AND |mutation pool stone| AND |mutation pool wheat|",
+    "requires": "|mutation pool light| AND |mutation pool red| AND |mutation pool stone| AND |mutation pool wheat| AND |crop nether stone lily| AND |crop wheat|",
     "region": "cropsNH main"
   },
   {
