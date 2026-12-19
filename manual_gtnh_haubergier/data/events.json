@@ -24,13 +24,13 @@
   },
   {
     "name": "EBF reached",
-    "category": [],
+    "category": ["LV_Progression"],
     "requires": "",
     "region": "post EBF"
   },
   {
     "name": "twillight forest reached",
-    "category": [],
+    "category": ["LV_Progression"],
     "requires": "|twillight forest| AND |progressive piston:1| AND |progressive conveyor:1| AND |progressive assembler:1| AND |progressive robot arm:1|",
     "region": "post BBF"
   },
@@ -780,7 +780,7 @@
   },
   {
     "name": "crop bauxia",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "MV_Progression"],
     "requires": "|crop galvania| AND |crop nickelback|",
     "region": "cropsNH breeder"
   },
@@ -870,7 +870,7 @@
   },
   {
     "name": "crop trollplant",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "EV_Progression" ],
     "requires": "|crop fertilia| AND |crop goldfish| AND |crop reactoria|",
     "region": "cropsNH breeder"
   },
@@ -882,7 +882,7 @@
   },
   {
     "name": "crop garnydinia",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "MV_Progression" ],
     "requires": "|crop diareed| AND |crop redstraw|",
     "region": "cropsNH breeder"
   },
@@ -942,7 +942,7 @@
   },
   {
     "name": "crop oil berry",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "MV_Progression" ],
     "requires": "|crop soul sand lily| AND |crop withereed|",
     "region": "cropsNH breeder"
   },
@@ -996,13 +996,13 @@
   },
   {
     "name": "crop micadia",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "MV_Progression" ],
     "requires": "|crop tine| AND |crop bauxia|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop titania",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "EV_Progression" ],
     "requires": "|crop bauxia| AND |crop redstraw|",
     "region": "cropsNH breeder"
   },
@@ -1026,7 +1026,7 @@
   },
   {
     "name": "crop platina",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "HV_Progression" ],
     "requires": "|crop diareed| AND |crop rubyne|",
     "region": "cropsNH breeder"
   },
@@ -1038,43 +1038,43 @@
   },
   {
     "name": "crop scheelinium",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "EV_Progression" ],
     "requires": "|crop titania| AND |crop pyrolusium| AND |crop end stone lily|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop reactoria",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "EV_Progression" ],
     "requires": "|crop titania| AND |crop god of thunder|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop iridine",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "IV_Progression" ],
     "requires": "|crop scheelinium| AND |crop platina|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop osmianth",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "IV_Progression" ],
     "requires": "|crop platina| AND |crop scheelinium|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop star wart",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "EV_Progression" ],
     "requires": "|crop withereed| AND |crop titania| AND |crop god of thunder|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop stargatium",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "IV_Progression" ],
     "requires": "|crop iridine| AND |crop trollplant|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop transformium",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "EV_Progression" ],
     "requires": "|crop trollplant| AND |crop bauxia| AND |crop titania|",
     "region": "cropsNH breeder"
   },
@@ -1086,13 +1086,13 @@
   },
   {
     "name": "crop space flower",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "IV_Progression" ],
     "requires": "|crop end stone lily| AND |crop titania|",
     "region": "cropsNH breeder"
   },
   {
     "name": "crop magical nightshade",
-    "category": [ "cropsNH" ],
+    "category": [ "cropsNH", "HV_Progression" ],
     "requires": "|crop primordial berry| AND |crop mana bean| AND |crop cinderpearl| AND |crop shimmerleaf|",
     "region": "cropsNH breeder"
   },

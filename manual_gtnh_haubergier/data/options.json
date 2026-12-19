@@ -9,7 +9,7 @@
             "display_name": "The End Objective",
             "description": "Which quest to end the playthrough at.",
             "aliases": {"easiest": 0},
-            "hidden": false
+            "hidden": true
         },
         "death_link": {
             "default": false
@@ -27,13 +27,21 @@
             "Enable all quests that can be obtained up to the specified tier",
             "0: steam",
             "1: LV",
-            "etc."
+            "etc.",
+            "Automatically sets the goal to the capstone quest of the chapter"
           ],
           "type": "Range",
           "default": 0,
           "range_start": 0,
           "range_end": 1
        },
+       "Early_ore_finder_wand":{
+            "description": [
+              "Makes the ore finder wand needed to logically progress past the BBF to stop it from spawning too late in progression"
+            ],
+            "type": "Toggle",
+            "default": true
+        },
         "Include_helpful_items":{
             "description": [
               "Add useful items in the pool that are normally made later in progression or rare lootbag drops",

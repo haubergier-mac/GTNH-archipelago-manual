@@ -7,6 +7,9 @@
     "yaml_option": [ "Include_The_Green_Revolution_quests" ],
     "hidden": true
   },
+  "The green revolution": {
+    "yaml_option": ["Include_The_Green_Revolution_quests"]
+  },
   "Tier 1: LV": {
   },
   "LV_Progression":{

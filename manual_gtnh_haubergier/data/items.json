@@ -1303,14 +1303,6 @@
     },
     {
       "count": 1,
-      "name": "vacuum tubes",
-      "category": [
-        "Circuitry"
-      ],
-      "progression": true
-    },
-    {
-      "count": 1,
       "name": "resistors",
       "category": [
         "Circuitry"
@@ -1318,7 +1310,7 @@
       "progression": true
     },
     {
-      "count": 1,
+      "count": 0,
       "name": "progressive circuit board",
       "category": [
         "Circuitry"
@@ -1326,19 +1318,10 @@
       "progression": true
     },
     {
-      "count": 1,
-      "name": "electronic circuit",
+      "count": 0,
+      "name": "progressive circuit",
       "category": [
         "Circuitry"
-      ],
-      "progression": true
-    },
-    {
-      "count": 1,
-      "name": "good circuit",
-      "category": [
-        "Circuitry",
-        "LV_Progression"
       ],
       "progression": true
     },

@@ -108,7 +108,7 @@
     "connects_to": [
       "nether"
     ],
-    "requires": "|BBF|"
+    "requires": "|BBF| AND (|ore finder wand| OR {YamlDisabled(Early_ore_finder_wand)})"
   },
   "nether": {
     "connects_to": [
@@ -146,7 +146,7 @@
   },
   "LV start": {
     "connects_to": [ "post EBF", "cropsNH LV" ],
-    "requires": "|progressive motor:1| AND |electronic circuit| AND |progressive machine hull:1| AND |progressive steam turbine:1| AND |resistors| AND |vacuum tubes| AND |progressive circuit board:1| AND {YamlCompare(Last_tier_progression >= 1)}"
+    "requires": "|progressive motor:1| AND |progressive circuit:2| AND |progressive machine hull:1| AND |progressive steam turbine:1| AND |resistors| AND |progressive circuit board:1| AND {YamlCompare(Last_tier_progression >= 1)}"
   },
   "post EBF": {
     "connects_to": ["MV start"],

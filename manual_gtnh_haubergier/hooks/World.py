@@ -151,6 +151,11 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     item_config["progressive advanced boiler"] = min(tier, 3)
     item_config["progressive energy hatch"] = tier
 
+    if tier >= 3:
+        item_config["progressive circuit"] = 4 * tier - 2
+    else:
+        item_config["progressive circuit"] = max(2, 3 * tier)
+
 
     if tier > 4:
         item_config["progressive coils"] = tier + 1 # extra HSS-S coil

@@ -1943,7 +1943,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|vacuum tubes|"
+      "requires": "|progressive circuit:1|"
     },
     {
       "name": "Circuit boards",
@@ -1951,7 +1951,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|progressive circuit board:1| AND |vacuum tubes|"
+      "requires": "|progressive circuit board:1| AND |progressive circuit:1|"
     },
     {
       "name": "resistor",
@@ -1967,7 +1967,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|electronic circuit| AND |resistors| AND |vacuum tubes| AND |progressive circuit board:1|"
+      "requires": "|resistors| AND |progressive circuit:2| AND |progressive circuit board:1|"
     },
     {
       "name": "basic crafting: machine hulls",
@@ -1992,7 +1992,7 @@
       "category": [
         "Goal"
       ],
-      "requires": "|progressive motor:1| AND |electronic circuit| AND |progressive machine hull:1| AND |progressive steam turbine:1| AND |resistors| AND |vacuum tubes| AND |progressive circuit board:1|"
+      "requires": "|progressive motor:1| AND |progressive circuit:2| AND |progressive machine hull:1| AND |progressive steam turbine:1| AND |resistors| AND |progressive circuit board:1|"
     },
     {
       "name": "Rubber soft mallet",
@@ -2657,7 +2657,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive circuit:3| AND |progressive circuit board:2|"
     },
     {
       "name": "Basic circuit assembler (LV goal)",
@@ -2665,7 +2665,7 @@
       "category": [
         "Goal"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |good circuit| AND |progressive emitter:1|",
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive circuit:3| AND |progressive circuit board:2| AND |progressive emitter:1|",
       "victory": true
     },
     {
@@ -2674,7 +2674,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive circuit:3| AND |progressive circuit board:2| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1|"
     },
     {
       "name": "Analysing the soil",
@@ -2682,7 +2682,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1| AND |progressive seismic prospector:1|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive circuit:3| AND |progressive circuit board:2| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1| AND |progressive seismic prospector:1|"
     },
     {
       "name": "I guess it's an inkjet?",
@@ -2690,7 +2690,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1| AND |progressive seismic prospector:1| AND |progressive printer:1|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive circuit:3| AND |progressive circuit board:2| AND |progressive emitter:1| AND |progressive sensor:1| AND |progressive scanner:1| AND |progressive seismic prospector:1| AND |progressive printer:1|"
     },
     {
       "name": "Mercury",
