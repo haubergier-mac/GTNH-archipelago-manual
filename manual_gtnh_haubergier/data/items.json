@@ -59,7 +59,7 @@
       "filler": true
     },
     {
-      "count": 1,
+      "count": 15,
       "name": "Lootbag (basic stone age) x1",
       "category": [
         "/give items"
@@ -67,7 +67,7 @@
       "filler": true
     },
     {
-      "count": 1,
+      "count": 15,
       "name": "Lootbag (Steam age) x1",
       "category": [
         "/give items"
@@ -75,7 +75,7 @@
       "filler": true
     },
     {
-      "count": 1,
+      "count": 15,
       "name": "Lootbag (LV) x1",
       "category": [
         "/give items",
@@ -84,8 +84,71 @@
       "filler": true
     },
     {
+      "count": 10,
+      "name": "Lootbag (MV) x1",
+      "category": [
+        "/give items",
+        "MV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 10,
+      "name": "Lootbag (HV) x1",
+      "category": [
+        "/give items",
+        "HV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 10,
+      "name": "Lootbag (EV) x1",
+      "category": [
+        "/give items",
+        "EV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 10,
+      "name": "Lootbag (IV) x1",
+      "category": [
+        "/give items",
+        "IV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 10,
+      "name": "Lootbag (LuV) x1",
+      "category": [
+        "/give items",
+        "LuV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 10,
+      "name": "Lootbag (ZPM) x1",
+      "category": [
+        "/give items",
+        "ZPM_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 10,
+      "name": "Lootbag (UV) x1",
+      "category": [
+        "/give items",
+        "UV_Progression"
+      ],
+      "filler": true
+    },
+    {
       "count": 1,
-      "name": "Coal coke x32",
+      "name": "Coal coke x64",
       "category": [
         "/give items"
       ],
@@ -93,7 +156,7 @@
     },
     {
       "count": 1,
-      "name": "Bronze ingot x32",
+      "name": "Bronze ingot x64",
       "category": [
         "/give items"
       ],
@@ -109,7 +172,7 @@
     },
     {
       "count": 1,
-      "name": "Steel ingot x16",
+      "name": "Steel ingot x32",
       "category": [
         "/give items"
       ],
@@ -120,6 +183,78 @@
       "name": "Rubber bar x32",
       "category": [
         "/give items"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Aluminium ingot x32",
+      "category": [
+        "/give items",
+        "MV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Silicon solar grade x32",
+      "category": [
+        "/give items",
+        "MV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "polyethylene sheet x128",
+      "category": [
+        "/give items",
+        "MV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Stainless steel ingot x32",
+      "category": [
+        "/give items",
+        "HV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "PTFE sheet x64",
+      "category": [
+        "/give items",
+        "HV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Titanium ingot x32",
+      "category": [
+        "/give items",
+        "EV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Platinum ingot x32",
+      "category": [
+        "/give items",
+        "EV_Progression"
+      ],
+      "filler": true
+    },
+    {
+      "count": 1,
+      "name": "Epoxid sheet x128",
+      "category": [
+        "/give items",
+        "EV_Progression"
       ],
       "filler": true
     },
@@ -1136,7 +1271,7 @@
         "steam machines"
       ],
       "progression": true
-    },
+    },  
     {
       "count": 1,
       "name": "steam forge hammer",
@@ -1841,6 +1976,14 @@
     },
     {
       "count": 0,
+      "name": "progressive bio lab",
+      "category": [
+        "electric machines"
+      ],
+      "progression": true
+    },
+    {
+      "count": 0,
       "name": "progressive printer",
       "category": [
         "electric machines"
@@ -1867,7 +2010,7 @@
       "count": 0,
       "name": "progressive steam turbine",
       "category": [
-        "electric machines"
+        "Generators"
       ],
       "progression": true
     },
@@ -1875,7 +2018,7 @@
       "count": 0,
       "name": "progressive gas turbine",
       "category": [
-        "electric machines"
+        "Generators"
       ],
       "progression": true
     },
@@ -1883,7 +2026,7 @@
       "count": 0,
       "name": "progressive combustion generator",
       "category": [
-        "electric machines"
+        "Generators"
       ],
       "progression": true
     },
@@ -1891,7 +2034,7 @@
       "count": 0,
       "name": "progressive semifluid generator",
       "category": [
-        "electric machines"
+        "Generators"
       ],
       "progression": true
     },
@@ -1899,7 +2042,7 @@
       "count": 0,
       "name": "progressive acid generator",
       "category": [
-        "electric machines"
+        "Generators"
       ],
       "progression": true
     },
@@ -1907,7 +2050,7 @@
       "count": 0,
       "name": "progressive advanced boiler",
       "category": [
-        "electric machines"
+        "Generators"
       ],
       "progression": true
     },

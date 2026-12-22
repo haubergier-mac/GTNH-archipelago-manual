@@ -157,6 +157,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     item_config["progressive energy hatch"] = tier
     item_config["progressive prospector's scanner"] = min(tier, 9)
     item_config["progressive electric prospector's scanner"] = min(max(0, tier-5), 4)
+    item_config["progressive bio lab"] = max(tier-2, 0)
 
     if tier >= 3:
         item_config["progressive circuit"] = 4 * tier - 2
@@ -206,40 +207,74 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
 # The complete item pool prior to being set for generation is provided here, in case you want to make changes to it
 def after_create_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     itemNamesToEntirelyRemove: list[str] = ["Oops This Shouldn't Show Up"]
+    tier = get_option_value(multiworld, player, "Last_tier_progression")
 
     # List of filler items that should only show once. Currently obsolete.
     junkOnce: list[str] = []
     # List of items you want to include any amount of after the junkOnce has gone through.
     junkMisc: list[str] = [
-        "Lootbag (basic stone age) x1",#1
-        "Lootbag (Steam age) x1",
-        "Lootbag (LV) x1",
-        "Coal coke x32",
-        "Bronze ingot x32",#5
-        "Iron ingot x32",
-        "Steel ingot x16",
+        "Coins x15", 
+        "Coins x10", #1
+        "Coins x5",
+        "Coal coke x64", #3
+        "Bronze ingot x64", 
+        "Iron ingot x32", #5
+        "Steel ingot x32",
         "Rubber bar x32",
-        "Coins x15",
-        "Coins x10",#10
-        "Coins x5"
+        "Aluminium ingot x32", 
+        "Silicon solar grade x128",
+        "polyethylene sheet x128", #10
+        "Stainless steel ingot x32", 
+        "PTFE sheet x64",
+        "Titanium ingot x32", 
+        "platinum ingot x32",
+        "Epoxid sheet x128" #15
     ]
     # Corresponding to junkMisc, a list of weights.
     junkMiscWeights: list[int] = [
-        20,#1
+        30, 
+        45, #1
         25,
+        10, #3
+        20,
+        15, #5
+        10,
+        5,
+        0, 
         0,
-        4,
-        4,#5
-        8,
-        4,
-        4,
-        40,
-        50,#10
-        30
+        0, #10
+        0,
+        0,
+        0,
+        0,
+        0
     ]
 
-    if (is_option_enabled(multiworld, player, "Include_LV_Progression")):
-        junkMiscWeights[2] = 20
+    if (tier >= 1):
+        junkMiscWeights[3] = 5
+        junkMiscWeights[4] = 10
+        junkMiscWeights[6] = 15
+        junkMiscWeights[7] = 10
+    if (tier >= 2):
+        junkMiscWeights[8] = 15
+        junkMiscWeights[9] = 5
+        junkMiscWeights[10] = 5
+    if (tier >= 3):
+        junkMiscWeights[0] = 40
+        junkMiscWeights[1] = 80
+        junkMiscWeights[2] = 0
+        junkMiscWeights[9] = 10
+        junkMiscWeights[10] = 10
+        junkMiscWeights[11] = 15
+        junkMiscWeights[12] = 5
+
+    if (tier >= 4):
+        junkMiscWeights[12] = 10
+        junkMiscWeights[13] = 15
+        junkMiscWeights[13] = 15
+        junkMiscWeights[14] = 5
+        junkMiscWeights[15] = 5
+
 
     # junkMiscReal is filled with one of the item for each weight it has. This is so that the randomness is weighted.
     junkMiscReal = []
