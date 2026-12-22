@@ -49,5 +49,15 @@ If a quest is locked and an appropriate item for it isn't listed here, assume yo
   <li>progressive [<em>tiered multiblock component</em>]</li>
 </ul>
 
+following are all quest tabs that are toggled by individual settings
+<h5>CROPSNH PROGRESSION ITEMS:</h5>
+<ul>
+  <li>crop(stick)</li>
+  <li>spade</li>
+  <li>watering can</li>
+  <li>individual mutation pools</li>
+</ul>
+
+
 <h2>AI Disclosure</h2>
 No AI was used at any point in the making of this apworld, nor will it be used in the future.
