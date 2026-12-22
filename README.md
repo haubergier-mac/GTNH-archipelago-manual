@@ -39,7 +39,8 @@ If a quest is locked and an appropriate item for it isn't listed here, assume yo
   <li>steam [<em>machine name</em>] (high pressure versions aren't items)
   <li>multiblocks
   <li>circuit components
-
+    <ul> circuits are progressive, use the in-game circuit chart to know which circuits are available reading collumns top-down THEN left-right. This means progressive circuit 3 would allow to make the first ULV, LV and MV circuits.
+    </ul>
   <li> both of these start from the first ELECTRIC tier available
   <ul>
     <li>progressive [<em>electric component name</em>]</li>
