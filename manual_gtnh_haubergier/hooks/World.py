@@ -46,9 +46,13 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
 
     if tier == 0:
         world.options.goal.value = world.victory_names.index("Steam-a-licious! (Steam goal)")
-    else:
-        if tier == 1:
-            world.options.goal.value = world.victory_names.index("Basic circuit assembler (LV goal)")
+        pass
+    if tier == 1:
+        world.options.goal.value = world.victory_names.index("Basic circuit assembler (LV goal)")
+        pass
+    if tier == 2:
+        world.options.goal.value = world.victory_names.index("Advanced circuits (MV goal)")
+        pass
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
@@ -111,6 +115,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     item_config["progressive centrifuge"] = tier
     item_config["progressive electrolyser"] = tier
     item_config["progressive electromagnetic separator"] = tier
+    item_config["progressive dehydrator"] = max(min(tier - 1, 6), 0)
     item_config["progressive polarizer"] = tier
     item_config["progressive chemical reactor"] = tier
     item_config["progressive distillery"] = tier

@@ -7,6 +7,9 @@
     "yaml_option": [ "Include_The_Green_Revolution_quests" ],
     "hidden": true
   },
+  "Feeding yourself": {
+    "yaml_option": ["Include_Feeding_yourself_quests"]
+  },
   "The green revolution": {
     "yaml_option": ["Include_The_Green_Revolution_quests"]
   },

@@ -166,6 +166,6 @@
   },
   "HV start": {
     "connects_to": [],
-    "requires": "|progressive machine hull:3|"
+    "requires": "|progressive machine hull:3| AND |HV circuit| AND |polyethylene sheets| AND |MV power|"
   }
 }

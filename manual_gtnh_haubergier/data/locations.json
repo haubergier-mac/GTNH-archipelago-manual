@@ -959,7 +959,7 @@
       "category": [
         "Tier 0: stone age"
       ],
-      "requires": ""
+      "requires": "|windmill|"
     },
     {
       "name": "XP Usage?!",
@@ -967,7 +967,7 @@
       "category": [
         "Tier 0: stone age"
       ],
-      "requires": ""
+      "requires": "|smeltery|"
     },
     {
       "name": "Too many Leaves",
@@ -1603,7 +1603,7 @@
     },
     {
       "name": "Moving your tanks, chests, and barrels",
-      "region": "post BBF",
+      "region": "rubber",
       "category": [
         "Tier 0.5: steam"
       ],
@@ -1631,7 +1631,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": ""
+      "requires": "|progressive mining level:5|"
     },
     {
       "name": "Tool Forge",
@@ -1639,7 +1639,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge|"
+      "requires": "|tool forge| AND |progressive mining level:5|"
     },
     {
       "name": "Cutting a tree log by log is so old school",
@@ -1647,7 +1647,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge|"
+      "requires": "|tool forge| AND |progressive mining level:5|"
     },
     {
       "name": "One block mining is so old school",
@@ -1655,7 +1655,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge|"
+      "requires": "|tool forge| AND |progressive mining level:5|"
     },
     {
       "name": "Wooden crossbow",
@@ -1663,7 +1663,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge| AND |progressive weapon damage:4|"
+      "requires": "|tool forge| AND |progressive mining level:5| AND |progressive weapon damage:4|"
     },
     {
       "name": "Wooden bolts",
@@ -1671,7 +1671,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge| AND |progressive weapon damage:4|"
+      "requires": "|tool forge| AND |progressive mining level:5| AND |progressive weapon damage:4|"
     },
     {
       "name": "Mining dirt block by block is so old school",
@@ -1679,7 +1679,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge|"
+      "requires": "|tool forge| AND |progressive mining level:5|"
     },
     {
       "name": "Handpicking crops is so old school",
@@ -1687,7 +1687,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": "|tool forge|"
+      "requires": "|tool forge| AND |progressive mining level:5|"
     },
     {
       "name": "Upgrade: better furnace",
@@ -1895,7 +1895,7 @@
       "category": [
         "Tier 0.5: steam"
       ],
-      "requires": ""
+      "requires": "|plunger|"
     },
     {
       "name": "pollution what....?",
@@ -1971,6 +1971,14 @@
     },
     {
       "name": "basic crafting: machine hulls",
+      "region": "rubber",
+      "category": [
+        "Tier 0.5: steam"
+      ],
+      "requires": "|progressive machine hull:1|"
+    },
+    {
+      "name": "basic crafting: rotors",
       "region": "rubber",
       "category": [
         "Tier 0.5: steam"
@@ -2305,7 +2313,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": ""
+      "requires": "|progressive bending machine:1| AND |progressive piston:1|"
     },
     {
       "name": "No more filing",
@@ -2633,7 +2641,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "|progressive centrifuge:1| OR |steam separator|"
+      "requires": "(|progressive centrifuge:1| OR |steam separator|)"
     },
     {
       "name": "Enderman smelterman",
@@ -2842,7 +2850,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "|progressive piston:1| AND |progressive conveyor:1| AND |progressive assembler:1| AND |progressive robot arm:1| AND |progressive steam valve:1|"
+      "requires": "|progressive piston:1| AND |progressive conveyor:1| AND |progressive assembler:1| AND |progressive robot arm:1| AND |progressive steam valve:1| AND |progressive pump:1|"
     },
     {
       "name": "Steam regulator",
@@ -3098,7 +3106,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": "|progressive chemical reactor:1|"
+      "requires": "|progressive chemical reactor:1| AND |progressive electrolyser:1|"
     },
     {
       "name": "Magnets != magic",
@@ -3544,7 +3552,8 @@
       "name": "Improving conduits",
       "region": "MV start",
       "category": [
-        "Tier 2: MV"
+        "Tier 2: MV",
+        "HV_Progression"
       ],
       "requires": "|HV assembler|"
     },
@@ -3558,6 +3567,14 @@
     },
     {
       "name": "Simple RF power: Liquids",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Brewing liquids",
       "region": "MV start",
       "category": [
         "Tier 2: MV"
@@ -3715,7 +3732,7 @@
         "Tier 2: MV"
       ],
       "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive robot arm:2| AND |progressive dehydrator:1|"
-    }, 
+    },
     {
       "name": "Even rarer earths",
       "region": "MV start",
@@ -3789,6 +3806,14 @@
       "requires": "|progressive motor:2|"
     },
     {
+      "name": "You're gonna hate this in MV too #2",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2|"
+    },
+    {
       "name": "GT tanks, HV tank",
       "region": "MV start",
       "category": [
@@ -3810,7 +3835,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:2|"
     },
     {
       "name": "Molten plastic",
@@ -3818,7 +3843,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:2|"
     },
     {
       "name": "Iron (III) chloride",
@@ -3826,7 +3851,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:2|"
     },
     {
       "name": "Sodium persulfate",
@@ -3834,7 +3859,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:2|"
     },
     {
       "name": "HCL",
@@ -3842,7 +3867,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "(|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|) OR |progressive electrolyser:2|"
+      "requires": "(|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:2|) OR |progressive electrolyser:2|"
     },
     {
       "name": "Empty plastic board",
@@ -3850,7 +3875,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:2|"
     },
     {
       "name": "Chemical lesson, part two",
@@ -3890,7 +3915,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|progressive fluid solidifer:1|"
+      "requires": "|progressive fluid solidifier:1|"
     },
     {
       "name": "O like oxygen",
@@ -4169,7 +4194,7 @@
       "category": [
         "Tier 2: MV"
       ],
-      "requires": "|Transistors|"
+      "requires": "|transistors|"
     },
     {
       "name": "Integrated circuit",
@@ -4188,10 +4213,20 @@
       "requires": "|MV chips| AND |progressive circuit:5|"
     },
     {
+      "name": "Advanced circuits (MV goal)",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Goal"
+      ],
+      "requires": "|progressive circuit:6| AND |transistors| AND |progressive arc furnace:1|",
+      "victory": true
+    },
+    {
       "name": "Advanced circuits",
       "region": "HV kanthal EBF",
       "category": [
-        "Tier 2: MV"
+        "Tier 2: MV",
+        "HV_Progression"
       ],
       "requires": "|progressive circuit:6| AND |transistors| AND |progressive arc furnace:1|"
     },
@@ -5881,11 +5916,12 @@
     },
     {
       "name": "Why one coke oven when you can have ten?",
-      "region": "coke oven",
+      "region": "LV start",
       "category": [
-        "multiblock goals"
+        "multiblock goals",
+        "LV_progression"
       ],
-      "requires": ""
+      "requires": "|progressive conveyor:1| AND |progressive pump:1|"
     },
     {
       "name": "STEAM-POWERED BREAKTHROUGH",
@@ -5901,7 +5937,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam squasher|"
     },
     {
       "name": "A steam-powered whirl!",
@@ -5909,7 +5945,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam separator|"
     },
     {
       "name": "Pressure washing!",
@@ -5917,7 +5953,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam purifier|"
     },
     {
       "name": "Smelt all the things...",
@@ -5925,7 +5961,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam hearth|"
     },
     {
       "name": "Steam fusing?",
@@ -5933,7 +5969,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam fuser|"
     },
     {
       "name": "Steam stomping!",
@@ -5941,7 +5977,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam presser|"
     },
     {
       "name": "Steam blender?",
@@ -5949,7 +5985,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam blender|"
     },
     {
       "name": "Steamy mincer",
@@ -5957,7 +5993,7 @@
       "category": [
         "mass processing"
       ],
-      "requires": ""
+      "requires": "|steam grinder|"
     }
   ]
 }

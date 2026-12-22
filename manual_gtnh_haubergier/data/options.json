@@ -50,6 +50,14 @@
             "type": "Toggle",
             "default": false
         },
+        "Include_Feeding_yourself_quests":{
+            "description": [
+              "Enable the Feeding yourself quest tab, centered around making food",
+              "Will mostly add checks pre-steam age"
+            ],
+            "type": "Toggle",
+            "default": false
+        },
         "Include_The_Green_Revolution_quests":{
             "description": [
               "Enable the green revolution quest tab, themed around cropsNH",

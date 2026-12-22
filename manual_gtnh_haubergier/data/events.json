@@ -47,6 +47,18 @@
     "region": "MV start"
   },
   {
+    "name": "HV circuit",
+    "category": ["MV_Progression"],
+    "copy_location": "Advanced circuits",
+    "region": "HV kanthal EBF"
+  },
+  {
+    "name": "polyethylene sheets",
+    "category": ["MV_Progression"],
+    "copy_location": "Molten plastic",
+    "region": "MV start"
+  },
+  {
     "name": "BBF reached",
     "category": [],
     "requires": "",

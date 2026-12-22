@@ -1593,6 +1593,14 @@
     },
     {
       "count": 0,
+      "name": "progressive dehydrator",
+      "category": [
+        "electric machines"
+      ],
+      "progression": true
+    },
+    {
+      "count": 0,
       "name": "progressive polarizer",
       "category": [
         "electric machines"
