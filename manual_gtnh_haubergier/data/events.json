@@ -17,6 +17,36 @@
     "region": "post compressor"
   },
   {
+    "name": "ore proc byproduct",
+    "category": ["LV_Progression"],
+    "requires": "(|steam grinder| OR |progressive macerator:1|) AND (|steam separator| OR |progressive centrifuge:1|) AND |progressive ore washer:1| AND |progressive sifter:1|",
+    "region": "post EBF"
+  },
+  {
+    "name": "MV assembler",
+    "category": ["MV_Progression"],
+    "requires": "|progressive assembler:2| AND |progressive motor:2| AND |progressive piston:2| AND |progressive conveyor:2| AND |progressive robot arm:2|",
+    "region": "MV start"
+  },
+  {
+    "name": "HV assembler",
+    "category": ["HV_Progression"],
+    "requires": "|progressive assembler:3| AND |progressive motor:3| AND |progressive piston:3| AND |progressive conveyor:3| AND |progressive robot arm:3|",
+    "region": "HV start"
+  },
+  {
+    "name": "MV chips",
+    "category": ["MV_Progression"],
+    "requires": "|progressive laser engraver:2| AND |progressive cutting machine:2| AND |progressive piston:2| AND |progressive emitter:2| AND |progressive conveyor:2| AND ((|ore proc byproduct| AND |progressive lathe:1|) OR |progressive lathe:2|) AND |progressive electrolyser:2|",
+    "region": "MV start"
+  },
+  {
+    "name": "MV power",
+    "category": ["MV_Progression"],
+    "requires": "|progressive motor:2| AND (|progressive steam turbine:2| OR (|progressive pump:1| AND |progressive combustion generator:2| AND |progressive piston:2|) OR (|progressive gas turbine:2| AND |progressive distillery:2| AND |progressive pump:2| AND |pyrolyse oven| AND |progressive crop manager:1|))",
+    "region": "MV start"
+  },
+  {
     "name": "BBF reached",
     "category": [],
     "requires": "",
@@ -32,7 +62,7 @@
     "name": "twillight forest reached",
     "category": ["LV_Progression"],
     "requires": "|twillight forest| AND |progressive piston:1| AND |progressive conveyor:1| AND |progressive assembler:1| AND |progressive robot arm:1|",
-    "region": "post BBF"
+    "region": "post EBF"
   },
   {
     "name": "crop stone lily",

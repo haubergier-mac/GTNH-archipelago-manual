@@ -417,6 +417,22 @@
       "progression": true
     },
     {
+      "count": 0,
+      "name": "progressive prospector's scanner",
+      "category": [
+        "GT items"
+      ],
+      "progression": true
+    },
+    {
+      "count": 0,
+      "name": "progressive electric prospector's scanner",
+      "category": [
+        "GT items"
+      ],
+      "progression": true
+    },
+    {
       "count": "8",
       "name": "progressive mining level",
       "category": [
@@ -1302,14 +1318,6 @@
       "progression": true
     },
     {
-      "count": 1,
-      "name": "resistors",
-      "category": [
-        "Circuitry"
-      ],
-      "progression": true
-    },
-    {
       "count": 0,
       "name": "progressive circuit board",
       "category": [
@@ -1327,10 +1335,27 @@
     },
     {
       "count": 1,
+      "name": "resistors",
+      "category": [
+        "Circuitry"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
       "name": "diodes",
       "category": [
         "Circuitry",
         "LV_Progression"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "transistors",
+      "category": [
+        "Circuitry",
+        "MV_Progression"
       ],
       "progression": true
     },
@@ -1899,6 +1924,36 @@
       "name": "EBF",
       "category": [
         "LV_Progression",
+        "electric machines",
+        "multiblocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "pyrolyse oven",
+      "category": [
+        "MV_Progression",
+        "electric machines",
+        "multiblocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "advanced coke oven",
+      "category": [
+        "MV_Progression",
+        "electric machines",
+        "multiblocks"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "fluid drilling rig",
+      "category": [
+        "MV_Progression",
         "electric machines",
         "multiblocks"
       ],

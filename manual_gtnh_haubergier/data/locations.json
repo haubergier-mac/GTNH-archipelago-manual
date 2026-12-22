@@ -1978,7 +1978,7 @@
       "requires": "|progressive machine hull:1|"
     },
     {
-      "name": "basic crafting: rotors",
+      "name": "basic crafting: motors",
       "region": "rubber",
       "category": [
         "Tier 0.5: steam"
@@ -2097,7 +2097,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": ""
+      "requires": "|twillight forest|"
     },
     {
       "name": "Aluminium tank",
@@ -2105,7 +2105,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": ""
+      "requires": "|twillight forest|"
     },
     {
       "name": "Your magic progression",
@@ -2113,7 +2113,7 @@
       "category": [
         "Tier 1: LV"
       ],
-      "requires": ""
+      "requires": "|twillight forest|"
     },
     {
       "name": "Mica ore",
@@ -3283,6 +3283,1190 @@
         "Tier 1: LV"
       ],
       "requires": "|progressive mining level:7| AND (|steam macerator| OR |steam grinder| OR |progressive macerator:1|) AND |progressive conveyor:1| AND |progressive cutting machine:1| AND |progressive piston:1| AND |progressive bending machine:1| AND |progressive lathe:1|"
+    },
+    {
+      "name": "Tier 2 (MV)",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Advanced macerator",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive macerator:2| AND |progressive piston:2|"
+    },
+    {
+      "name": "Advanced compressor",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive compressor:2| AND |progressive piston:2|"
+    },
+    {
+      "name": "Welcome to the church of benzene",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "MV motor",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Gut-enough for you? Bet you thought newspapers were dead!",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive chemical bath:1|"
+    },
+    {
+      "name": "Do you feel unlucky?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive chemical bath:1|"
+    },
+    {
+      "name": "You're gonna hate this in MV too #5",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive emitter:2|"
+    },
+    {
+      "name": "Where's that handyman when you need him?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive emitter:2|"
+    },
+    {
+      "name": "BEEEP BEEEP BEEEP",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive emitter:2|"
+    },
+    {
+      "name": "MV wiremill",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive wiremill:2|"
+    },
+    {
+      "name": "String theory?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive wiremill:2| AND |progressive fluid solidifier:1|"
+    },
+    {
+      "name": "You're gonna hate this in MV too #6",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive sensor:2|"
+    },
+    {
+      "name": "Portable prospecting tool",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive sensor:2| AND |progressive prospector's scanner:2|"
+    },
+    {
+      "name": "Tantalum ore",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "IO, IO, it's off to EnderIO we go",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Come to the dark side...",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "All the crops you would want",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "Dark steel tools",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mining level:7|"
+    },
+    {
+      "name": "Dislocator inhibitor",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive canner:1|"
+    },
+    {
+      "name": "Dark steel pipes",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Caging a demon - Wither killing chamber",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "There can be only one...",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive extruder:2|"
+    },
+    {
+      "name": "Dark steel chest",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive cutting machine:1| AND |progressive lathe:1|"
+    },
+    {
+      "name": "Machine chassis",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "RF batteries",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive canner:1| AND (|progressive cutting machine:1| OR |progressive fluid solidifier:1|)"
+    },
+    {
+      "name": "Ore processing, kind of...",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Grinding heads are better than none",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "conduits",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "Making things pretty",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler| AND |progressive chemical bath:1|"
+    },
+    {
+      "name": "Conduit probe",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Yet another wrench",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Improving conduits",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|HV assembler|"
+    },
+    {
+      "name": "Portable tanks",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Simple RF power: Liquids",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Hootch",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Tasty...",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Fire water",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Smelting all-joy",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "Simple RF power: Solid",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "You're gonna hate this in MV too #3",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2|"
+    },
+    {
+      "name": "Auto mining MV",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive miner:2|"
+    },
+    {
+      "name": "Still no filing in MV",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive lathe:2|"
+    },
+    {
+      "name": "Press all the things in MV",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive forming press:2|"
+    },
+    {
+      "name": "MV bending",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive bending machine:2|"
+    },
+    {
+      "name": "Too many items? Impossible!",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive bending machine:2| AND (|progressive cutting machine:1| OR |progressive fluid solidifier:1|)"
+    },
+    {
+      "name": "Passive chunkloading",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive bending machine:2| AND (|progressive cutting machine:1| OR |progressive fluid solidifier:1|)"
+    },
+    {
+      "name": "All those chunks, all in a row",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive bending machine:2| AND (|progressive cutting machine:1| OR |progressive fluid solidifier:1|)"
+    },
+    {
+      "name": "Extrude all the things",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive extruder:2|"
+    },
+    {
+      "name": "Pipes, pipes everywhere",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive extruder:2|"
+    },
+    {
+      "name": "Better tools",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive extruder:2|"
+    },
+    {
+      "name": "You're going to hate this in MV too #4",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive robot arm:2|"
+    },
+    {
+      "name": "Speeding up slow machines",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive robot arm:2| AND |progressive world accelerator:2|"
+    },
+    {
+      "name": "Chemical dehydrator",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive robot arm:2| AND |progressive dehydrator:1|"
+    }, 
+    {
+      "name": "Even rarer earths",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive piston:2| AND |progressive robot arm:2| AND |progressive dehydrator:1| AND |progressive chemical bath:1|"
+    },
+    {
+      "name": "You're going to hate this in MV too #1",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive conveyor:2|"
+    },
+    {
+      "name": "MV cutting machine",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive conveyor:2| AND |progressive cutting machine:2|"
+    },
+    {
+      "name": "Avengers, assemble! 2",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "A new alloy, soularium",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "A soul vessel",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "Large aluminium fluid cells",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "Creative flight with maglev",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV assembler|"
+    },
+    {
+      "name": "All we are is dust in the wind",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2|"
+    },
+    {
+      "name": "GT tanks, HV tank",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2|"
+    },
+    {
+      "name": "Super tank I",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifier:1|"
+    },
+    {
+      "name": "Fluid solidifier",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+    },
+    {
+      "name": "Molten plastic",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+    },
+    {
+      "name": "Iron (III) chloride",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+    },
+    {
+      "name": "Sodium persulfate",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+    },
+    {
+      "name": "HCL",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "(|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|) OR |progressive electrolyser:2|"
+    },
+    {
+      "name": "Empty plastic board",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive fluid solidifer:2|"
+    },
+    {
+      "name": "Chemical lesson, part two",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive chemical reactor:2|"
+    },
+    {
+      "name": "Ethylene",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Vinyl chloride",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Polyvinyl chloride",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "PVC sheets",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive fluid solidifer:1|"
+    },
+    {
+      "name": "O like oxygen",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Acetic acid",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Ethenone",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive chemical reactor:2|"
+    },
+    {
+      "name": "Molten polyethylene",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "A toolbox for all your tools",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Raw carbon mesh",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1|"
+    },
+    {
+      "name": "Carbon plates",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1|"
+    },
+    {
+      "name": "Electrolysing all the things",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Borax electrolysing",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2| AND |ore proc byproduct| AND |progressive motor:2| AND |progressive pump:2| AND |progressive pump:2| AND |progressive fluid extractor:2| AND |progressive fluid solidifier:1|"
+    },
+    {
+      "name": "Ruby electrolysing",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },  
+    {
+      "name": "Clay electrolysing",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Silicon dioxide",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Raw silicon dust",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Silicon tetrachloride",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },{
+      "name": "Silicon tetrachloride - continued",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Salty from all the silicon?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Trichlorosilane",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Trichlorosilane - continued",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Silicon solar grade",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2|"
+    },
+    {
+      "name": "Monocrystaline silicon boules",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive electrolyser:2| AND (|progressive forge hammer:1| OR |steam presser|)"
+    },
+    {
+      "name": "Silicon wafer",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Power of the sun",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1| AND |progressive piston:2| AND |progressive forming press:2|"
+    },
+    {
+      "name": "Power of the sun 1x1",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1| AND |progressive piston:2| AND |progressive forming press:2| AND |MV assembler|"
+    },
+    {
+      "name": "Power of the sun ULV",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1| AND |progressive piston:2| AND |progressive forming press:2| AND |MV assembler|"
+    },
+    {
+      "name": "MV precision laser engraver",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV chips| AND |progressive laser engraver:2| AND |progressive piston:2| AND |progressive motor:2| AND |progressive emitter:2|"
+    },
+    {
+      "name": "ILC and RAM",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV chips|"
+    },
+    {
+      "name": "Ultra low power IC",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV chips|"
+    },
+    {
+      "name": "MV energy hatch",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV chips| AND |MV assembler| AND |progressive energy hatch:2| AND |progressive pump:2|"
+    },
+    {
+      "name": "Cooling kanthal",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive chemical bath:2| AND |progressive motor:2| AND |progressive conveyor:2| AND |progressive pump:2|"
+    },
+    {
+      "name": "Coolant",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive chemical bath:2| AND |progressive motor:2| AND |progressive conveyor:2| AND |progressive pump:2| AND |progressive mixer:2|"
+    },
+    {
+      "name": "Venting the heat",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive chemical bath:2| AND |progressive motor:2| AND |progressive conveyor:2| AND |progressive pump:2| AND |progressive mixer:2|"
+    },
+    {
+      "name": "First kanthal",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Solar grade ingots",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Silicon plate",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Transistor",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|Transistors|"
+    },
+    {
+      "name": "Integrated circuit",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV chips| AND |progressive circuit:4|"
+    },
+    {
+      "name": "Good integrated circuits",
+      "region": "MV wafers",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|MV chips| AND |progressive circuit:5|"
+    },
+    {
+      "name": "Advanced circuits",
+      "region": "HV kanthal EBF",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive circuit:6| AND |transistors| AND |progressive arc furnace:1|"
+    },
+    {
+      "name": "Mixing at MV level",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2|"
+    },
+    {
+      "name": "Diesel fuel",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2| AND |progressive pump:1|"
+    },
+    {
+      "name": "Are you prepared for HV?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2| AND |progressive electrolyser:2|"
+    },
+    {
+      "name": "Stainless steel EBF processing",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2| AND |progressive electrolyser:2| AND |MV chips| AND |MV assembler| AND |progressive energy hatch:2| AND |progressive pump:2|"
+    },
+    {
+      "name": "MV superconductors (128 EU/t)",
+      "region": "HV start",
+      "category": [
+        "Tier 2: MV",
+        "HV_Progression"
+      ],
+      "requires": "|progressive electrolyser:3|"
+    },
+    {
+      "name": "MV advanced steam boiler",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2| AND |progressive electrolyser:2| AND |MV chips| AND |MV assembler| AND |progressive energy hatch:2| AND |progressive pump:2| AND |progressive advanced boiler:2|"
+    },
+    {
+      "name": "Stainless taking too long?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2| AND |progressive electrolyser:2| AND |MV chips| AND |MV assembler| AND |progressive energy hatch:2| AND |progressive pump:2|"
+    },
+    {
+      "name": "Cough cough - something needs to be done about the smell",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive mixer:2| AND |progressive electrolyser:2| AND |MV chips| AND |MV assembler| AND |progressive energy hatch:2| AND |progressive pump:2| AND |progressive pollution scrubber:2|"
+    },
+    {
+      "name": "Sodium hydroxide",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "I need a drink. And more chrome.",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive centrifuge:2| AND |progressive mixer:2|"
+    },
+    {
+      "name": "Simple item transfer",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Simple fluid transfer",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Advanced centrifuge",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive centrifuge:2| AND |progressive motor:2|"
+    },
+    {
+      "name": "Did you run low on gold or redstone?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive centrifuge:2| AND |progressive motor:2|"
+    },
+    {
+      "name": "Too much mercury?",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive centrifuge:2| AND |progressive motor:2| AND |progressive chemical reactor:2| AND |progressive acid generator:2|"
+    },
+    {
+      "name": "Bio fuels",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Plantballs",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Bio organic mesh",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1| AND |progressive brewery:1|"
+    },
+    {
+      "name": "Organic way",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive autoclave:1| AND |progressive brewery:1|"
+    },
+    {
+      "name": "Plant mass",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Bio chaff",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": ""
+    },
+    {
+      "name": "Way one: brewery",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive brewery:2|"
+    },
+    {
+      "name": "Way two: pyrolyse oven",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive piston:2| AND |pyrolyse oven|"
+    },
+    {
+      "name": "Biomass",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND ((|progressive piston:2| AND |pyrolyse oven|) OR |progressive brewery:2|)"
+    },
+    {
+      "name": "Fermented biomass",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND ((|progressive piston:2| AND |pyrolyse oven|) OR (|progressive brewery:2| AND |progressive fermenter:1|))"
+    },
+    {
+      "name": "Make a better distillery",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND ((|progressive piston:2| AND |pyrolyse oven|) OR |progressive brewery:2|) AND |progressive fermenter:2|"
+    },
+    {
+      "name": "Methane gas",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND ((|progressive piston:2| AND |pyrolyse oven|) OR (|progressive brewery:2| AND |progressive fermenter:1|))"
+    },
+    {
+      "name": "Methanol",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND ((|progressive piston:2| AND |pyrolyse oven|) OR (|progressive brewery:2| AND |progressive fermenter:1|))"
+    },
+    {
+      "name": "Ethanol",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND ((|progressive piston:2| AND |pyrolyse oven|) OR (|progressive brewery:2| AND |progressive fermenter:1|))"
+    },
+    {
+      "name": "Advanced fluid extractor",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive piston:2| AND |progressive fluid extractor:2|"
+    },
+    {
+      "name": "Seed oil",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive piston:2| AND |progressive fluid extractor:2|"
+    },
+    {
+      "name": "Fish oil",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive piston:2| AND |progressive fluid extractor:2|"
+    },
+    {
+      "name": "Bio diesel fuel",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive piston:2| AND |progressive fluid extractor:2| AND (|pyrolyse oven| OR (|progressive brewery:2| AND |progressive fermenter:1|))"
+    },
+    {
+      "name": "Glycerol",
+      "region": "MV start",
+      "category": [
+        "Tier 2: MV"
+      ],
+      "requires": "|progressive motor:2| AND |progressive pump:2| AND |progressive piston:2| AND |progressive fluid extractor:2| AND (|pyrolyse oven| OR (|progressive brewery:2| AND |progressive fermenter:1|))"
     },
     {
       "name": "Wheat Time",

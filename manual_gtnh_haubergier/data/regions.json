@@ -153,7 +153,19 @@
     "requires": "|progressive conveyor:1| AND |progressive robot arm:1| AND |progressive piston:1| AND |progressive assembler:1| AND |progressive fluid extractor:1| AND |progressive energy hatch:1| AND |progressive coils:1| AND |progressive bending machine:1| AND |progressive forming press:1| AND (|progressive mixer:1| OR |steam blender|) AND |progressive pump:1| AND |progressive distillery:1| AND |EBF| AND |crowbar| AND |soldering iron|"
   },
   "MV start": {
-    "connects_to": ["cropsNH breeder"],
-    "requires": ""
+    "connects_to": ["cropsNH breeder", "MV wafers"],
+    "requires": "(|progressive centrifuge:1| OR |steam separator|) AND |progressive chemical reactor:1| AND |progressive electrolyser:1| AND |diodes| AND |progressive circuit:3| AND |progressive circuit board:2| AND |twillight forest| AND |progressive machine hull:2| AND (|steam grinder| OR |progressive macerator:1|)"
+  },
+  "MV wafers": {
+    "connects_to": ["HV kanthal EBF"],
+    "requires": "|progressive electrolyser:2| AND (|progressive forge hammer:1| OR |steam presser|) AND |progressive cutting machine:1|"
+  },
+  "HV kanthal EBF": {
+    "connects_to": ["HV start"],
+    "requires": "|MV assembler| AND |progressive chemical bath:2| AND |progressive pump:2| AND |progressive mixer:2| AND |MV chips| AND |progressive energy hatch:2| AND |progressive coils:2| AND |MV power|"
+  },
+  "HV start": {
+    "connects_to": [],
+    "requires": "|progressive machine hull:3|"
   }
 }

@@ -150,6 +150,8 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     item_config["progressive acid generator"] = min(tier, 5)
     item_config["progressive advanced boiler"] = min(tier, 3)
     item_config["progressive energy hatch"] = tier
+    item_config["progressive prospector's scanner"] = min(tier, 9)
+    item_config["progressive electric prospector's scanner"] = min(max(0, tier-5), 4)
 
     if tier >= 3:
         item_config["progressive circuit"] = 4 * tier - 2
